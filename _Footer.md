@@ -1,0 +1,1 @@
+| OmniSciDB | Documentation | Setup |Community & Resources| Copyright © 2012-2018 Copyright & 2018 OmniSci, Inc. Documentation terms of use.
