@@ -1,3 +1,10 @@
+# Quickstart
+
+- Install the dependencies mentioned in the [Dependencies](#dependencies) section below.
+- [Download and Install](#DownloadsandInstallationInstructions) the package
+- Read up about [Usage and Configuration](#building)
+- Fork and Contribute your own modifications
+
 # Downloads and Installation Instructions
 
 OmniSci provides pre-built binaries for Linux for stable releases of the project:
@@ -41,14 +48,6 @@ This project is licensed under the [Apache License, Version 2.0](https://www.apa
 
 The repository includes a number of third party packages provided under separate licenses. Details about these packages and their respective licenses is at [ThirdParty/licenses/index.md](ThirdParty/licenses/index.md).
 
-# Contributing
-
-Developers are encouraged to contribute to this Open Source project to expand and enhance OmniSciDB capabilities. If you have questions and would like to connect with the maintainers of this open source project, please visit the official [online forum and community.](https://community.omnisci.com/home)
-
-If you're making your first contribution, check out [contribution wishlist](https://github.com/omnisci/omniscidb/contribute) with highlighted issues that would make great first contributions to this project. We also recommend visiting the [Roadmap](ROADMAP.md) to learn more about upocming features or checking out the [Issues](https://github.com/omnisci/omniscidb/issues) to see the latest updates or proposed content.
-
-## Contributor License Agreement (CLA)
-In order to clarify the intellectual property license granted with Contributions from any person or entity, OmniSci must have a Contributor License Agreement ("CLA") on file that has been signed by each Contributor, indicating agreement to the [Contributor License Agreement](CLA.txt). After making a pull request, a bot will notify you if a signed CLA is required and provide instructions for how to sign it. Please read the agreement carefully before signing and retain a copy for your records.
 
 # Building
 
@@ -352,3 +351,10 @@ The `cuda` package should set up the environment variables required to use CUDA.
 
     PATH=/opt/cuda/bin:$PATH
     export PATH
+
+# Contributing
+
+Developers are encouraged to contribute to this open source project. Check out the [Contributing page](https://github.com/snowcrash007/omniscidb/wiki/Contributing) to learn more.
+
+# Need Help?
+If you have questions and would like to connect with the maintainers of this open source project, please visit the official [online forum and community.](https://community.omnisci.com/home) or access additional resources on our [Community](https://github.com/snowcrash007/omniscidb/wiki/Community-&-Resources) page.
