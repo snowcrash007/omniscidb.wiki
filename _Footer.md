@@ -1,1 +1,1 @@
-| OmniSciDB | Documentation | Setup |Community & Resources| Copyright © 2012-2018 Copyright & 2018 OmniSci, Inc. Documentation terms of use.
+| [OmniSciDB](https://github.com/omnisci/omniscidb) | [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation) | [Setup](https://github.com/snowcrash007/omniscidb/wiki/Setup) |[Community & Resources](https://github.com/snowcrash007/omniscidb/wiki/Community-&-Resources)| Copyright & 2018 OmniSci, Inc. Documentation terms of use.
