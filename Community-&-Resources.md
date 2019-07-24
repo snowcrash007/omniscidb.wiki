@@ -6,6 +6,7 @@
 
 
 # Need Help? 
+Below is a list of community generated resources, how-tos, tutorials and more to help you get started and keep building with [OmniSciDB](http://www.github.com/omnisci/omniscidb).
 
 ## Tutorials & Demos
 * 
