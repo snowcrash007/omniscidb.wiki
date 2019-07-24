@@ -22,19 +22,15 @@ OmniSci provides pre-built binaries for Linux for stable releases of the project
 
 # Developing OmniSciDB: Table of Contents
 
-- [License](#license)
 - [Building](#building)
 - [Testing](#testing)
 - [Using](#using)
 - [Code Style](#code-style)
-
-
-# License
-
-This project is licensed under the [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0).
-
-The repository includes a number of third party packages provided under separate licenses. Details about these packages and their respective licenses is at [ThirdParty/licenses/index.md](ThirdParty/licenses/index.md).
-
+- [Connectors & Projects](#Connectors&Projects)
+- [Resources](#resources)
+- [Contributing](#Contributing)
+- [Need Help?](#NeedHelp?)
+- [License](#license)
 
 # Building
 
@@ -183,6 +179,13 @@ Note: `clang-tidy` may make invalid or overly verbose changes to the source code
 
 Note: the `clang-tidy` target uses the `run-clang-tidy.py` script provided with LLVM, which may depend on `PyYAML`. The target also depends on `jq`, which is used to filter portions of the `compile_commands.json` file.
 
+# Connectors & Projects
+In addition to OmniSciDB, there are other open source projects that connect to OmniSciDB based on programming language such as Javascript, Python and Julia.
+
+* [MapD connector](https://github.com/omnisci/mapd-connector) A JavaScript library for connecting to a OmniSci GPU database and running queries.
+* [PyMapD](https://github.com/omnisci/pymapd) Python client for OmniSci GPU-accelerated SQL engine and analytics platform
+* [OmniSci.jl](https://github.com/omnisci/OmniSci.jl) Julia client for OmniSci GPU-accelerated SQL engine and analytics platform.
+
 # Resources
 
 - [OmniSci Platform Documentation](https://www.omnisci.com/docs/latest/)
@@ -196,3 +199,9 @@ Developers are encouraged to contribute to this open source project. Check out t
 
 # Need Help?
 If you have questions and would like to connect with the maintainers of this open source project, please visit the official [online forum and community.](https://community.omnisci.com/home) or access additional resources on our [Community](https://github.com/snowcrash007/omniscidb/wiki/Community-&-Resources) page.
+
+# License
+
+This project is licensed under the [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+
+The repository includes a number of third party packages provided under separate licenses. Details about these packages and their respective licenses is at [ThirdParty/licenses/index.md](ThirdParty/licenses/index.md).
