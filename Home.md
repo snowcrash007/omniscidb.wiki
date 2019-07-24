@@ -17,9 +17,9 @@ For more information, please see the [Architecture](https://github.com/snowcrash
 # Quickstart
 
 - Install the dependencies mentioned in the [Dependencies](#dependencies) section below.
-- [Download and Install](#DownloadsandInstallationInstructions) the package
+- [Download and Install](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation#DownloadsandInstallationInstructions) the package
 - Read up about [Usage and Configuration](#building)
-- Fork and Contribute your own modifications
+- Fork and [Contribute](https://github.com/snowcrash007/omniscidb/wiki/Contributing) your own modifications
 
 
 # Navigating Around
