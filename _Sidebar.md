@@ -17,6 +17,7 @@
 
 ### Contributing
 * [Contributing](https://github.com/snowcrash007/omniscidb/wiki/Contributing)
+* [Contribution Wishlist](https://github.com/omnisci/omniscidb/contribute)
 * [Roadmap](https://github.com/snowcrash007/omniscidb/wiki/Roadmap)
 
 ## Need Help?
