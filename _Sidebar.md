@@ -8,6 +8,7 @@
 ## Building
 * [Setup](https://github.com/snowcrash007/omniscidb/wiki/Setup)
 * [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation)
+* [Dependencies](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Dependencies)
 * [Partner Marketplaces](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners)
 
 ## Community 
