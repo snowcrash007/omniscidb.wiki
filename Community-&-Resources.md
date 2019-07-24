@@ -1,9 +1,8 @@
 # Welcome to the OmniSciDB Community!
-| Community Forum| News & Updates | Contributing | Partner Marketplaces |
+| Community Forum| [Events](https://community.omnisci.com/events/calendar)  | Contributing | Partner Marketplaces |
 | -- | -- | --|--|
 | -- | -- | --|--|
-| Overview of OmniSciDB| Developer Friendly Technical Documentation | Step-by-step getting started documentation | Important Links, community resources and updates |
-
+| Important Links, community resources and updates| Meetups, conferences, usergroups and more | Learn how to start contributing | Learn more about our partnerships with companies like AWS, Azure or Google Cloud.|
 
 # Need Help? 
 Below is a list of community generated resources, how-tos, tutorials and more to help you get started and keep building with [OmniSciDB](http://www.github.com/omnisci/omniscidb).
