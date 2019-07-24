@@ -3,7 +3,7 @@
 - Install the dependencies mentioned in the [Dependencies](#dependencies) section below.
 - [Download and Install](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation#DownloadsandInstallationInstructions) the package
 - Read up about [Usage and Configuration](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation#building)
-- Fork and [Contribute](https://github.com/snowcrash007/omniscidb/wiki/Contributing) your own modifications
+- Fork and [contribute](https://github.com/snowcrash007/omniscidb/wiki/Contributing) your own modifications
 
 
 # Ready to Build?
