@@ -3,6 +3,17 @@ OmniSciDB, formerly MapD Core, is an open source SQL-based, relational, columnar
 
 In this wiki you will find documentation, resources and updates for developers working with (or contributing to) the [OmniSciDB project](https://github.com/omnisci/omniscidb/). 
 
+# OmniSciDB Overview
+OmniSciDB is the core database in 
+
+![OmniSciDB Architecture](https://www.omnisci.com/contentassets/f4aca4cb63ef4b7b940d7c29d9111b3f/os_marketecture-diagram.png)
+
+Brief Explanation of Architecture:
+
+* 
+
+For more information, please see the [Architecture](https://github.com/snowcrash007/omniscidb/wiki/Architecture) page for more detail.
+
 # Quickstart
 
 - Install the dependencies mentioned in the [Dependencies](#dependencies) section below.
