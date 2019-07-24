@@ -22,19 +22,11 @@ OmniSci provides pre-built binaries for Linux for stable releases of the project
 
 # Developing OmniSciDB: Table of Contents
 
-- [Links](#links)
 - [License](#license)
 - [Building](#building)
 - [Testing](#testing)
 - [Using](#using)
 - [Code Style](#code-style)
-
-# Links
-
-- [OmniSci Platform Documentation](https://www.omnisci.com/docs/latest/)
-- [Release Notes](https://www.omnisci.com/docs/latest/7_0_release.html)
-- [OmniSci Downloads](https://www.omnisci.com/platform/downloads/)
-- [Doxygen-generated documentation](http://doxygen.omnisci.com/)
 
 
 # License
@@ -191,6 +183,12 @@ Note: `clang-tidy` may make invalid or overly verbose changes to the source code
 
 Note: the `clang-tidy` target uses the `run-clang-tidy.py` script provided with LLVM, which may depend on `PyYAML`. The target also depends on `jq`, which is used to filter portions of the `compile_commands.json` file.
 
+# Resources
+
+- [OmniSci Platform Documentation](https://www.omnisci.com/docs/latest/)
+- [Release Notes](https://www.omnisci.com/docs/latest/7_0_release.html)
+- [OmniSci Downloads](https://www.omnisci.com/platform/downloads/)
+- [Doxygen-generated documentation](http://doxygen.omnisci.com/)
 
 # Contributing
 
