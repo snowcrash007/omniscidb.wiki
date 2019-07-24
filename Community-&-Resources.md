@@ -30,6 +30,9 @@ In addition to OmniSciDB, there are other open source projects that connect to O
 ## More Resources
 * How-tos, code snippets and more on the [OmniSci Blog](https://www.omnisci.com/blog/)
 * Need a data set to practice with? Search the [Data Set Library](https://community.omnisci.com/browse/new-item2)
+* [OmniSci Platform Documentation](https://www.omnisci.com/docs/latest/)
+* [Release Notes](https://www.omnisci.com/docs/latest/7_0_release.html)
+* [OmniSci Downloads](https://www.omnisci.com/platform/downloads/)
 
 # Need Help?
 If you're interested in connecting to the maintainers of this project, please visit the official [online forum and community](https://community.omnisci.com/home) to post questions or [submit an issue](http://www.github.com/omnisci/omniscidb) to file a bug.
