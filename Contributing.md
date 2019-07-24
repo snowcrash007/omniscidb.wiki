@@ -28,7 +28,7 @@ The project contains an issue template which should help guiding you through the
 As a best practice, please consider logging an issue before beginning work on a pull request to allow for additional discussion with maintainers.
 
 ## Working on an issue
-See an issue you would like to start working on? Post in the issue. This will help everyone save time and prevent doubling up on work.
+See an issue you would like to start working on? Post your intention to work on the bug, feature or issue directly in the issue. This will help everyone save time and prevent doubling up on work.
 
 If you're on the hunt for great first contributions, we've collected all of the issues that would make great first contributions on our [contribution wishlist.](https://github.com/omnisci/omniscidb/contribute)
 
