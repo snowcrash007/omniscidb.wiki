@@ -1,5 +1,5 @@
 # Welcome to the OmniSciDB Community!
-| Forums| News & Updates | Contributing | Partner Marketplaces |
+| Community Forum| News & Updates | Contributing | Partner Marketplaces |
 | -- | -- | --|--|
 | -- | -- | --|--|
 | Overview of OmniSciDB| Developer Friendly Technical Documentation | Step-by-step getting started documentation | Important Links, community resources and updates |
