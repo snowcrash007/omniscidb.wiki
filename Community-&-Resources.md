@@ -1,5 +1,5 @@
 # Welcome to the OmniSciDB Community!
-| Community Forum| [Events](https://community.omnisci.com/events/calendar)  | [Contributing](https://github.com/snowcrash007/omniscidb/wiki/Contributing) | [Partner Marketplaces](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners) |
+| [Community Forum](https://community.omnisci.com/)| [Events](https://community.omnisci.com/events/calendar)  | [Contributing](https://github.com/snowcrash007/omniscidb/wiki/Contributing) | [Partner Marketplaces](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners) |
 | -- | -- | --|--|
 | -- | -- | --|--|
 | Important Links, community resources and updates| Meetups, conferences, usergroups and more | Learn how to start contributing | Learn more about our partnerships with companies like AWS, Azure or Google Cloud.|
