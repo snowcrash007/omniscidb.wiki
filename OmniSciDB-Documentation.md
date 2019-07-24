@@ -34,11 +34,11 @@ OmniSci provides pre-built binaries for Linux for stable releases of the project
 
 # Building
 
-If this is your first time building OmniSciDB, check out the [Setup](https://github.com/snowcrash007/omniscidb/wiki/Setup) page for a setup checklist and additional resources. Additionally, there is a curated list of [known issues & limitations](https://www.omnisci.com/docs/latest/7_known_issues.html) of this project.
+If this is your first time building OmniSciDB, check out the [Quickstart](#quickstart) above or visit the [Setup](https://github.com/snowcrash007/omniscidb/wiki/Setup) page for a setup checklist and additional resources. Additionally, there is a curated list of [known issues & limitations](https://www.omnisci.com/docs/latest/7_known_issues.html) of this project.
 
 **Reminder: Before you begin building, install the appropriate [dependencies](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Dependencies).**
 
-OmniSciDB uses CMake for its build system.
+OmniSciDB uses [CMake](https://cmake.org/) for its build system.
 
     mkdir build
     cd build
