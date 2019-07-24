@@ -9,9 +9,9 @@
 * [Setup](https://github.com/snowcrash007/omniscidb/wiki/Setup)
 * [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation)
 * [Partner Marketplaces](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners)
- * AWS
- * Google Cloud
- * Azure
+ - AWS
+ - Google Cloud
+ - Azure
 
 ## Community 
 * [Join the Community](https://github.com/snowcrash007/omniscidb/wiki/Community-&-Resources)
