@@ -15,10 +15,6 @@ Below is a list of community generated resources, how-tos, tutorials and more to
 
 ## Examples
 
-## More Resources
-* How-tos, code snippets and more on the [OmniSci Blog](https://www.omnisci.com/blog/)
-* Need a data set to practice with? Search the [Data Set Library](https://community.omnisci.com/browse/new-item2)
-
 ## Videos
 - Video overview of the Architecture
 
@@ -31,4 +27,9 @@ In addition to OmniSciDB, there are other open source projects that connect to O
 * [PyMapD](https://github.com/omnisci/pymapd) Python client for OmniSci GPU-accelerated SQL engine and analytics platform
 * [OmniSci.jl](https://github.com/omnisci/OmniSci.jl) Julia client for OmniSci GPU-accelerated SQL engine and analytics platform.
 
+## More Resources
+* How-tos, code snippets and more on the [OmniSci Blog](https://www.omnisci.com/blog/)
+* Need a data set to practice with? Search the [Data Set Library](https://community.omnisci.com/browse/new-item2)
+
+# Need Help?
 If you're interested in connecting to the maintainers of this project, please visit the official [online forum and community](https://community.omnisci.com/home) to post questions or [submit an issue](http://www.github.com/omnisci/omniscidb) to file a bug.
