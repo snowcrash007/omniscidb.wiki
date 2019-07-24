@@ -6,10 +6,17 @@
 - Fork and Contribute your own modifications
 
 # Ready to Build?
-| Community Forum| News & Updates | Contributing | Partner Marketplaces |
+| Documentation| Contributing | Partner Marketplaces | [Tutorials & Demos](https://github.com/snowcrash007/omniscidb/wiki/Tutorials-&-Demos) |
 | -- | -- | --|--|
 | -- | -- | --|--|
 | Overview of OmniSciDB| Developer Friendly Technical Documentation | Step-by-step getting started documentation | Important Links, community resources and updates |
+
+# Connectors & Projects
+In addition to OmniSciDB, there are other open source projects that connect to OmniSciDB based on programming language such as Javascript, Python and Julia.
+
+* [MapD connector](https://github.com/omnisci/mapd-connector) A JavaScript library for connecting to a OmniSci GPU database and running queries.
+* [PyMapD](https://github.com/omnisci/pymapd) Python client for OmniSci GPU-accelerated SQL engine and analytics platform
+* [OmniSci.jl](https://github.com/omnisci/OmniSci.jl) Julia client for OmniSci GPU-accelerated SQL engine and analytics platform.
 
 # Resources
 
