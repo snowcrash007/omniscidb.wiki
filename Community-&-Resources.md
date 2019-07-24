@@ -7,12 +7,16 @@
 
 # Need Help? 
 
-## Tutorials & Resources
-- How-tos, code snippets and more on the [OmniSci Blog](https://www.omnisci.com/blog/)
-- Tutorials
-- Need a data set to practice with? Search the [Data Set Library](https://community.omnisci.com/browse/new-item2)
+## Tutorials & Demos
+* 
+
+[Check out more Tutorials & Demos](https://github.com/snowcrash007/omniscidb/wiki/Tutorials-&-Demos)
 
 ## Examples
+
+## More Resources
+* How-tos, code snippets and more on the [OmniSci Blog](https://www.omnisci.com/blog/)
+* Need a data set to practice with? Search the [Data Set Library](https://community.omnisci.com/browse/new-item2)
 
 ## Videos
 - Video overview of the Architecture
