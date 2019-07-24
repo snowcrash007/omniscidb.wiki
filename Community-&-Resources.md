@@ -23,4 +23,4 @@
 
 [See More](https://www.youtube.com/channel/UCH8ag3Pm9-FBLKhq9dBBxcw)
 
-If you're interested in connecting to the maintainers of this project, please visit the official [online forum and community.](https://community.omnisci.com/home) to post questions or [submit an issue](http://www.github.com/omnisci/omniscidb) to file a bug.
+If you're interested in connecting to the maintainers of this project, please visit the official [online forum and community](https://community.omnisci.com/home) to post questions or [submit an issue](http://www.github.com/omnisci/omniscidb) to file a bug.
