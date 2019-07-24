@@ -7,6 +7,7 @@ OmniSci AWS AMI (Amazon Web Services Amazon Machine Image) allows developers to 
 * [Getting Started with OmniSci and AWS](https://www.omnisci.com/docs/latest/4_get_started_aws_ami.html)
 
 **Quickstart for AWS**
+
 These are brief instructions that skip to specific tasks you must perform to deploy a sample environment.
 
 * [Prerequisite](https://www.omnisci.com/docs/latest/4_get_started_aws_ami.html#prerequisite)
