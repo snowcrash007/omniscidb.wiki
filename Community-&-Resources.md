@@ -1,5 +1,6 @@
 Welcome to the OmniSciDB Community!
 
+
 ## Forums
 
 ## News & Updates
@@ -7,6 +8,7 @@ Welcome to the OmniSciDB Community!
 ## Contributing
 
 ## Partner Marketplaces
+
 
 # Need Help? 
 
