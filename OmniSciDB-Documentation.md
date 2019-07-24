@@ -1,6 +1,6 @@
 # Quickstart
 
-- Install the dependencies mentioned in the [Dependencies](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Dependencies)page.
+- Install the dependencies mentioned in the [Dependencies](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Dependencies) page.
 - [Download and Install](#DownloadsandInstallationInstructions) the package
 - Read up about [Usage and Configuration](#building)
 - Fork and Contribute your own modifications
@@ -35,6 +35,8 @@ OmniSci provides pre-built binaries for Linux for stable releases of the project
 # Building
 
 If this is your first time building OmniSciDB, check out the [Setup] page (https://github.com/snowcrash007/omniscidb/wiki/Setup) for a setup checklist and additional resources. Additionally, there is a curated list of [known issues & limitations](https://www.omnisci.com/docs/latest/7_known_issues.html) of this project.
+
+**Reminder: Before you begin building, install the appropriate [dependencies](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Dependencies).**
 
 OmniSciDB uses CMake for its build system.
 
@@ -188,10 +190,10 @@ In addition to OmniSciDB, there are other open source projects that connect to O
 
 # Resources
 
-- [OmniSci Platform Documentation](https://www.omnisci.com/docs/latest/)
-- [Release Notes](https://www.omnisci.com/docs/latest/7_0_release.html)
-- [OmniSci Downloads](https://www.omnisci.com/platform/downloads/)
-- [Doxygen-generated documentation](http://doxygen.omnisci.com/)
+* [Release Notes](https://www.omnisci.com/docs/latest/7_0_release.html)
+* [OmniSci Platform Documentation](https://www.omnisci.com/docs/latest/)
+* [OmniSci Downloads](https://www.omnisci.com/platform/downloads/)
+* [Doxygen-generated documentation](http://doxygen.omnisci.com/)
 
 # Contributing
 
