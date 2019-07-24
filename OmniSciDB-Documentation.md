@@ -124,6 +124,7 @@ The second command configures the build to prefer linking to the dependencies' s
 The last command generates a `.tar.gz` package. The `TGZ` can be replaced with, for example, `RPM` or `DEB` to generate a `.rpm` or `.deb`, respectively.
 
 # Using
+## Starting Using The StartOmniSci Wrapper
 
 The [`startomnisci`](startomnisci) wrapper script may be used to start OmniSciDB in a testing environment. This script performs the following tasks:
 
