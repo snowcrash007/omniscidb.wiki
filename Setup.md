@@ -20,7 +20,9 @@ In addition to OmniSciDB, there are other open source projects that connect to O
 
 # Resources
 
-- [OmniSci Platform Documentation](https://www.omnisci.com/docs/latest/)
-- [Release Notes](https://www.omnisci.com/docs/latest/7_0_release.html)
-- [OmniSci Downloads](https://www.omnisci.com/platform/downloads/)
-- [Doxygen-generated documentation](http://doxygen.omnisci.com/)
+* [OmniSci Platform Documentation](https://www.omnisci.com/docs/latest/)
+* [Release Notes](https://www.omnisci.com/docs/latest/7_0_release.html)
+* [OmniSci Downloads](https://www.omnisci.com/platform/downloads/)
+* [Doxygen-generated documentation](http://doxygen.omnisci.com/)
+* How-tos, code snippets and more on the [OmniSci Blog](https://www.omnisci.com/blog/)
+* Need a data set to practice with? Search the [Data Set Library](https://community.omnisci.com/browse/new-item2)
