@@ -1,6 +1,4 @@
-Welcome to the OmniSciDB Community!
-
-# Navigating Around
+# Welcome to the OmniSciDB Community!
 | Forums| News & Updates | Contributing | Partner Marketplaces |
 | -- | -- | --|--|
 | -- | -- | --|--|
