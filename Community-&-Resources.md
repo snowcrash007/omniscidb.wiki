@@ -3,7 +3,6 @@
 # Welcome to the OmniSci Community!
 | [Community Forum](https://community.omnisci.com/)| [Events](https://community.omnisci.com/events/calendar)  | [Contributing](https://github.com/snowcrash007/omniscidb/wiki/Contributing) | [Partners](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners) |
 | -- | -- | --|--|
-| -- | -- | --|--|
 | Ask questions, join discussion groups | Meetups, conferences, usergroups and more | Start contributing to this open source project | Learn more about our partnerships with companies like AWS, Azure or Google Cloud.|
 ***
 
