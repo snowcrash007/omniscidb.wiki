@@ -12,7 +12,7 @@
 ## Videos
 
 ### Architecture Overview
-* [OmniSci Architecture Overview - Data Processing](https://www.youtube.com/watch?v=hNjZtUijGU0): High-level overview of how OmniSciDB processes SQL queries on billions of rows at the speed of curiosity.
+* [OmniSci Architecture Overview: Data Processing](https://www.youtube.com/watch?v=hNjZtUijGU0): High-level overview of how OmniSciDB processes SQL queries on billions of rows at the speed of curiosity.
 * [OmniSci Architecture Overview: Data Storage](https://www.youtube.com/watch?v=IHoVTlk30h4): High-level overview of how data is stored in OmniSciDB.
 
 ### Installation Overviews
