@@ -9,7 +9,7 @@
 
 # Ready to Build?
 | [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation)| [Contributing](https://github.com/snowcrash007/omniscidb/wiki/Contributing) | [Partner Marketplaces](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners) | [Tutorials & Demos](https://github.com/snowcrash007/omniscidb/wiki/Tutorials-&-Demos) |
-| -- | -- | --|--|
+| :--: | :--: | :--: | :--: |
 | Developer Friendly Technical Documentation | Learn more about partner marketplaces. | Step-by-step getting started documentation | Important Links, community resources and updates |
 
 # Downloads and Installation Instructions
