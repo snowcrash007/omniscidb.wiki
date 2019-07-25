@@ -3,6 +3,8 @@
 - Install the dependencies mentioned in the [Dependencies](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Dependencies) page.
 - [Download and Install](#DownloadsandInstallationInstructions) the package
 - Read up about [Usage and Configuration](#building)
+- Initialize
+- Activate
 - Fork and [contribute](https://github.com/snowcrash007/omniscidb/wiki/Contributing) your own modifications
 
 # Developing OmniSciDB: Table of Contents
@@ -50,6 +52,8 @@ Learn more by visiting the [Setup](https://github.com/snowcrash007/omniscidb/wik
 If this is your first time building OmniSciDB, check out the [Quickstart](#quickstart) above or visit the [Setup](https://github.com/snowcrash007/omniscidb/wiki/Setup) page for a setup checklist and additional resources. Additionally, there is a curated list of [known issues & limitations](https://www.omnisci.com/docs/latest/7_known_issues.html) of this project.
 
 **Reminder: Before you begin building, install the appropriate [dependencies](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Dependencies).**
+
+If you've followed the installation guides listed in the [Downloads and Installation Instructions](#downloads-and-installation-instructions) section, you will need now be ready to build.
 
 OmniSciDB uses [CMake](https://cmake.org/) for its build system.
 
