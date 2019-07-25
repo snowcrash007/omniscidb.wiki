@@ -31,7 +31,7 @@ For complete [download and installation instructions](https://github.com/snowcra
 ***
 # Navigating Around
 | [OmniSciDB](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Overview) | [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation) | [Setup](https://github.com/snowcrash007/omniscidb/wiki/Setup) | [Community & Resources](https://github.com/snowcrash007/omniscidb/wiki/Community-&-Resources) |
-| -- | -- | --|--|
+| :--: | :--: | :--: | :--: |
 | Overview of OmniSciDB| Developer Friendly Technical Documentation | Step-by-step getting started documentation | Important links, community resources and updates |
 ***
 
