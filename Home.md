@@ -23,7 +23,7 @@ For more information, please see the [Architecture](https://github.com/snowcrash
 - Read up about [Usage and Configuration](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation#building)
 - Fork and [contribute](https://github.com/snowcrash007/omniscidb/wiki/Contributing) your own modifications
 
-For complete [download and installation instructions](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation#downloads-and-installation-instructions), please visit the Documentation page.
+For complete [download and installation instructions](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation#downloads-and-installation-instructions), please visit the [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation) page.
 
 # Navigating Around
 | [OmniSciDB](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Overview) | [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation) | [Setup](https://github.com/snowcrash007/omniscidb/wiki/Setup) | [Community & Resources](https://github.com/snowcrash007/omniscidb/wiki/Community-&-Resources) |
