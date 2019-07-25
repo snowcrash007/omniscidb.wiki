@@ -1,10 +1,11 @@
 # Quickstart
 
-- Install the dependencies mentioned in the [Dependencies](#dependencies) section below.
-- [Download and Install](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation#DownloadsandInstallationInstructions) the package
-- Read up about [Usage and Configuration](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation#building)
-- Fork and [contribute](https://github.com/snowcrash007/omniscidb/wiki/Contributing) your own modifications
-
+- Install the dependencies mentioned in the [Dependencies](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Dependencies) page.
+- [Download and Install](#DownloadsandInstallationInstructions) the package.
+- Read up about [Usage and Configuration](#building)
+- Initialize servers [using a wrapper](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation/_edit#starting-using-the-startomnisci-wrapper) or [manually](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation/_edit#starting-manually)
+- [Load sample data.](#working-with-data) Sample sets can be found in the [Data Set Library](https://community.omnisci.com/browse/new-item2).
+- Perform a Sample Query
 
 # Ready to Build?
 | [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation)| [Contributing](https://github.com/snowcrash007/omniscidb/wiki/Contributing) | [Partner Marketplaces](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners) | [Tutorials & Demos](https://github.com/snowcrash007/omniscidb/wiki/Tutorials-&-Demos) |
