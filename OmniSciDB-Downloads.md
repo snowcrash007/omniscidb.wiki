@@ -1,8 +1,9 @@
-# Downloads and Installation Instructions
 
 | [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation)| [Contributing](https://github.com/snowcrash007/omniscidb/wiki/Contributing) | [Partner Marketplaces](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners) | [Tutorials & Demos](https://github.com/snowcrash007/omniscidb/wiki/Tutorials-&-Demos) |
 | -- | -- | --|--|
 | Overview of OmniSciDB| Developer Friendly Technical Documentation | Step-by-step getting started documentation | Important Links, community resources and updates |
+
+# Downloads and Installation Instructions
 
 #Downloads
 Below you will find a complete list of resources an instructions on downloading OmniSciDB.
