@@ -1,8 +1,20 @@
-#Google Cloud Platform
+
+| OmniSciDB | Documentation | Setup |Community & Resources|
+| -- | -- | --|--|
+| -- | -- | --|--|
+|  | Developer Friendly Technical Documentation | Step-by-step getting started documentation | Important Links, community resources and updates |
+
+# Getting Started
+
+* [Google Cloud Platform](#google-cloud-platform)
+* [AWS](#aws)
+* [Azure](#azure)
+
+## Google Cloud Platform
 
 In order to launch OmniSciDB on Google Cloud Platform (GCP), you must have an account. By going through the Quickstart below, you will be prompted to sign up if you do not already have an account.
 
-## Quickstart for Google Cloud Platform and OmniSciDB
+### Quickstart for OmniSciDB and Google Cloud Platform 
 * Launch OmniSci on Google Cloud Platform by selecting and configuring a GPU-enabled instance. Search for OmniSci on the omnisci-launcher-public project on Google Cloud Platform, and select a solution.
 * On the solution Launcher Page, click Launch on Compute Engine to begin configuring your deployment.
 * Complete the configuration on the new deployment page.
@@ -14,10 +26,10 @@ In order to launch OmniSciDB on Google Cloud Platform (GCP), you must have an ac
 
 For the complete and detailed instructions and additional links, please visit the [Getting Started with OmniSci and Google Cloud Platform](https://www.omnisci.com/docs/latest/4_get_started_gcp.html) page.
 
-# AWS
+## AWS
 OmniSci AWS AMI (Amazon Web Services Amazon Machine Image) allows developers to try OmniSciDB and OmniSci Immerse in the cloud. Perform visual analytics with the included New York Taxi database (featured in [this video](https://www.youtube.com/watch?v=-2RmJODMhWI)), or import and explore your own data. 
 
-## Quickstart for AWS and OmniSciDB
+### Quickstart for OmniSciDB and AWS
 
 These are brief instructions that skip to specific tasks you must perform to deploy a sample environment.
 
@@ -28,6 +40,29 @@ These are brief instructions that skip to specific tasks you must perform to dep
 * [Accessing Your OmniSci Instance Using SSH](https://www.omnisci.com/docs/latest/4_get_started_aws_ami.html#accessing-your-omnisci-instance-using-ssh)
 
 For the complete instructions and additional links, please visit the [Getting Started with OmniSci and AWS](https://www.omnisci.com/docs/latest/4_get_started_aws_ami.html) page.
+
+## Azure
+
+In order to get started with OmniSciDB on Azure, you must have a Microsoft Azure account. If you do not have an account, go to the [Microsoft Azure home page to sign up for one](https://azure.microsoft.com/en-us/).
+
+### Quickstart for OmniSciDB and Azure
+
+* [Configure Your OmniSci instance](https://www.omnisci.com/docs/latest/4_get_started_azure.html#launching-your-instance)
+* Log in to you Microsoft Azure portal.
+* On the left side menu, create a Resource group, or use one that your organization has created.
+* On the left side menu, click Virtual machines, and then click Add.
+* Create your virtual machine.
+* Click Review + create. Azure reviews your entries, creates the required services, deploys them, and starts the VM.
+* Once the VM is running, select the VM you just created and click the Networking tab.
+* Click the Add inbound button and configure security rules to allow any source, any destination, and destination port 9092 so you can access OmniSci Immerse from a browser on that port.Consider renaming the rule to 9092-Immerse or something similar so that the default name makes sense.
+* Click Add and verify that your new rule appears.
+
+The Azure-specific configuration is complete. 
+
+Next, follow [standard OmniSci installation instructions](https://www.omnisci.com/docs/latest/4_installation_recipes.html) for your Linux distribution and installation method.
+
+For the complete instructions with screenshots, please visit the [Getting Started with OmniSci and Azure](https://www.omnisci.com/docs/latest/4_get_started_azure.html) page.
+
 
 # Become a Partner
 Interested in becoming an OmniSci Partner? Learn more about [partnerships](https://www.omnisci.com/company/partners) and apply to become a partner.
