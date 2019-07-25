@@ -12,8 +12,24 @@
 * [Azure](#azure)
 
 ## Docker
+### CPU
+The Docker CPU install requires the least preparation and configuration of the available installation choices.
+
+* [Docker EE CPU Installation Recipe](https://www.omnisci.com/docs/latest/4_docker_cpu_ee_recipe.html)
+* [Docker OS CPU Installation Recipe](https://www.omnisci.com/docs/latest/4_docker_cpu_os_recipe.html)
+
+### GPU
+Docker GPU installation requires additional preparation to enable the Docker container to take advantage of the NVIDIA cards on the host machine.
+
+* Docker EE GPU for Apt Installation Recipe
+* Docker OS GPU for Apt Installation Recipe
+
+For the complete and detailed instructions and additional links, please visit the [Getting Started with OmniSci and Docker](https://www.omnisci.com/docs/latest/4_docker.html) page. 
 
 For additional information, please view this helpful video on [Installing OmniSci Open Source for CPU with Docker](https://www.youtube.com/watch?v=09jp0XNzAHQ).
+
+Have Questions?
+Join the conversation on the official online community with the [Docker discussion group and topic list](https://community.omnisci.com/topicpages/curatedtopics/csp-docker).
  
 ## Google Cloud Platform
 
@@ -31,6 +47,9 @@ In order to launch OmniSciDB on Google Cloud Platform (GCP), you must have an ac
 
 For the complete and detailed instructions and additional links, please visit the [Getting Started with OmniSci and Google Cloud Platform](https://www.omnisci.com/docs/latest/4_get_started_gcp.html) page.
 
+Have Questions?
+Join the conversation on the official online community with the [GCP discussion group and topic list](https://community.omnisci.com/topicpages/curatedtopics/csp-gcp).
+
 ## AWS
 OmniSci AWS AMI (Amazon Web Services Amazon Machine Image) allows developers to try OmniSciDB and OmniSci Immerse in the cloud. Perform visual analytics with the included New York Taxi database (featured in [this video](https://www.youtube.com/watch?v=-2RmJODMhWI)), or import and explore your own data. 
 
@@ -45,6 +64,9 @@ These are brief instructions that skip to specific tasks you must perform to dep
 * [Accessing Your OmniSci Instance Using SSH](https://www.omnisci.com/docs/latest/4_get_started_aws_ami.html#accessing-your-omnisci-instance-using-ssh)
 
 For the complete instructions and additional links, please visit the [Getting Started with OmniSci and AWS](https://www.omnisci.com/docs/latest/4_get_started_aws_ami.html) page.
+
+Have Questions?
+Join the conversation on the official online community with the [AWS discussion group and topic list](https://community.omnisci.com/topicpages/curatedtopics/csp-aws).
 
 ## Azure
 
@@ -68,6 +90,9 @@ The Azure-specific configuration is complete.
 Next, follow [standard OmniSci installation instructions](https://www.omnisci.com/docs/latest/4_installation_recipes.html) for your Linux distribution and installation method.
 
 For the complete instructions with screenshots, please visit the [Getting Started with OmniSci and Azure](https://www.omnisci.com/docs/latest/4_get_started_azure.html) page.
+
+Have Questions?
+Join the conversation on the official online community with the [Azure discussion group and topic list](https://community.omnisci.com/topicpages/curatedtopics/csp-azure).
 
 # Become a Partner
 Interested in becoming an OmniSci Partner? Learn more about [partnerships](https://www.omnisci.com/company/partners) and apply to become a partner.
