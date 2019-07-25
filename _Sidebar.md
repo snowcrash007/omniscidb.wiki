@@ -11,7 +11,7 @@
 * [Dependencies](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Dependencies)
 * [Known Issues & Limitations](https://www.omnisci.com/docs/latest/7_known_issues.html)
 * [Release Notes](https://www.omnisci.com/docs/latest/7_0_release.html)
-* [Partner Marketplaces](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners)
+* [Partners](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners)
 
 ## Community 
 * [Join the Community](https://github.com/snowcrash007/omniscidb/wiki/Community-&-Resources)
