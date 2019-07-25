@@ -24,5 +24,4 @@
 * [Roadmap](https://github.com/snowcrash007/omniscidb/wiki/Roadmap)
 
 ## Need Help?
-* [Community Forum](https://community.omnisci.com/home)
-* [FAQ](https://github.com/snowcrash007/omniscidb/wiki/FAQ)
+* [Post questions to the official Community Forum](https://community.omnisci.com/home)
