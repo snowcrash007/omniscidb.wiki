@@ -54,7 +54,7 @@ If this is your first time building OmniSciDB, check out the [Quickstart](#quick
 
 **Reminder: Before you begin building, install the appropriate [dependencies](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Dependencies).**
 
-If you've followed the installation guides listed in the [Downloads and Installation Instructions](#downloads-and-installation-instructions) section, you will need now be ready to build.
+Once you have completed the installation guide listed in the [Downloads and Installation Instructions](#downloads-and-installation-instructions), you are ready to build.
 
 OmniSciDB uses [CMake](https://cmake.org/) for its build system.
 
