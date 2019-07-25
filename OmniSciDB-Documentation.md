@@ -1,24 +1,25 @@
 # Quickstart
 
 - Install the dependencies mentioned in the [Dependencies](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Dependencies) page.
-- [Download and Install](#DownloadsandInstallationInstructions) the package
+- [Download and Install](#DownloadsandInstallationInstructions) the package.
 - Read up about [Usage and Configuration](#building)
-- Initialize
-- Activate
-- Fork and [contribute](https://github.com/snowcrash007/omniscidb/wiki/Contributing) your own modifications
+- Initialize servers [using a wrapper](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation/_edit#starting-using-the-startomnisci-wrapper) or [manually](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation/_edit#starting-manually)
+- [Load sample data.](#working-with-data) Sample sets can be found in the [Data Set Library](https://community.omnisci.com/browse/new-item2).
+- Perform a Sample Query
 
 # Developing OmniSciDB: Table of Contents
 
-- [Downloads and Installation Instructions](#downloads-and-installation-instructions)
-- [Building](#building)
-- [Testing](#testing)
-- [Using](#using)
-- [Code Style](#code-style)
-- [APIS, Interfaces & Projects](#apis-interfaces--projects)
-- [Resources](#resources)
-- [Contributing](#Contributing)
-- [Need Help?](#NeedHelp?)
-- [License](#license)
+* [Downloads and Installation Instructions](#downloads-and-installation-instructions)
+* [Building](#building)
+* [Testing](#testing)
+* [Using](#using)
+* [Working With Data](#working-with-data)
+* [Code Style](#code-style)
+* [APIS, Interfaces & Projects](#apis-interfaces--projects)
+* [Resources](#resources)
+* [Contributing](#Contributing)
+* [Need Help?](#NeedHelp?)
+* [License](#license)
 
 # Downloads and Installation Instructions
 
@@ -164,16 +165,41 @@ Initialize the `data` storage directory. This command only needs to be run once.
 Start the OmniSciDB server:
 
     ./bin/omnisci_server
-
-If desired, insert a sample dataset by running the `insert_sample_data` script in a new terminal:
-
-    ../insert_sample_data
-
 You can now start using the database. The `omnisql` utility may be used to interact with the database from the command line:
 
     ./bin/omnisql -p HyperInteractive
 
 where `HyperInteractive` is the default password. The default user `admin` is assumed if not provided.
+
+# Working With Data
+
+Now that you're ready to start building, you can insert a sample dataset by running the `insert_sample_data` script in a new terminal:
+
+    ../insert_sample_data
+
+Additional data sets can be found in the [Data Set Library](https://community.omnisci.com/browse/new-item2).
+
+## Loading Data
+There are several possible ways to load data to OmniSci using SQL commands.
+
+* [COPY FROM](https://www.omnisci.com/docs/latest/6_loading_data.html#copy-from)
+* [SQLImporter](https://www.omnisci.com/docs/latest/6_loading_data.html#sqlimporter)
+* [StreamInsert](https://www.omnisci.com/docs/latest/6_loading_data.html#streaminsert)
+* [Importing AWS S3 Files](https://www.omnisci.com/docs/latest/6_loading_data.html#importing-aws-s3-files)
+* [KafkaImporter](https://www.omnisci.com/docs/latest/6_loading_data.html#kafkaimporter)
+* [StreamImporter](https://www.omnisci.com/docs/latest/6_loading_data.html#streamimporter)
+* [HDFS with Sqoop](https://www.omnisci.com/docs/latest/6_loading_data.html#hdfs)
+
+If you need a complete list and more detailed instructions, please visit the [OmniSci documentation](https://www.omnisci.com/docs/latest/6_loading_data.html).
+
+## Exporting Data
+
+COPY TO
+`COPY ( <SELECT statement> ) TO '<file path>' [WITH (<property> = value, ...)];`
+
+<file path> must be a path on the server. This command exports the results of any SELECT statement to the file. There is a special mode when <file path> is empty. In that case, the server automatically generates a file in <OmniSci Directory>/omnisci_export that is the client session id with the suffix .txt.
+
+Access a table of available properties in the optional WITH clause and more detailed instructions on the [OmniSci documentation](https://www.omnisci.com/docs/latest/6_exporting_data.html).
 
 # Code Style
 
@@ -198,6 +224,7 @@ A [`.clang-tidy`](https://clang.llvm.org/extra/clang-tidy/) configuration is pro
 Note: `clang-tidy` may make invalid or overly verbose changes to the source code. It is recommended to first commit your changes, then run `clang-tidy` and review its recommended changes before amending them to your commit.
 
 Note: the `clang-tidy` target uses the `run-clang-tidy.py` script provided with LLVM, which may depend on `PyYAML`. The target also depends on `jq`, which is used to filter portions of the `compile_commands.json` file.
+
 
 # APIS, Interfaces & Projects
 ## APIS & Interfaces
