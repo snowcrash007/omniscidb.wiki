@@ -15,10 +15,10 @@ OmniSciDB is designed to deliver:
 * advanced memory management
 
 ## Native SQL
-With native SQL support, OmniSciDB returns query results hundreds of times faster than CPU-only analytical database platforms. Use your existing SQL knowledge to query data. You can use the standalone SQL engine with the command line, or the SQL editor that is part of the OmniSci Immerse visual analytics interface. Your SQL query results can output to OmniSci Immerse or to third-party software such as Birst, Power BI, Qlik, or Tableau.
+With native SQL support, OmniSciDB returns query results hundreds of times faster than CPU-only analytical database platforms. Use existing SQL knowledge to query data. Developers can use the standalone SQL engine with the command line, or the SQL editor that is part of the OmniSci Immerse visual analytics interface. SQL query results can output to [OmniSci Immerse](https://www.omnisci.com/docs/latest/1_overview.html#Immerse) or to third-party software such as [Birst](https://www.birst.com/), [Power BI (Microsoft)](https://powerbi.microsoft.com/en-us/), [Qlik](https://www.qlik.com/us/), or [Tableau](https://www.tableau.com/).
 
 ## Geospatial Data
-OmniSciDB can store and query data using native Open Geospatial Consortium (OGC) types, including POINT, LINESTRING, POLYGON, and MULTIPOLYGON. With geo type support, you can query geo data at scale using special geospatial functions. Using the power of GPU processing, you can quickly and interactively calculate distances between two points and intersections between objects.
+OmniSciDB can store and query data using native [Open Geospatial Consortium (OGC)](http://www.opengeospatial.org/) types, including POINT, LINESTRING, POLYGON, and MULTIPOLYGON. With geo type support, you can query geo data at scale using special geospatial functions. Using the power of GPU processing, you can quickly and interactively calculate distances between two points and intersections between objects.
 
 # Contributing
 OmniSciDB is open source and developers are encouraged to contribute to this open source project. Check out the [Contributing](https://github.com/snowcrash007/omniscidb/wiki/Contributing) page to learn more. 
