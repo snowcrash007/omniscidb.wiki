@@ -35,9 +35,14 @@ Below is a list of community generated resources, how-tos, tutorials and more to
 
 ## Videos & Presentations
 
+### Highlighted Presentations
 * [OmniSci Community: CalHacks 5.0 at Berkeley](https://www.youtube.com/watch?v=vgmXkEOExYE)
 * [Geospatial Data Today: The Top 3 Ways Geospatial Data is like Snoop Dog](https://www.youtube.com/watch?v=VXKiIsDdWAo)
 * [OmniSci & Vancouver Analytics Meetup](https://www.youtube.com/watch?v=MZBrgQWd61A)
+
+### ICYMI: All of our presentations from Meetups, Conferences and Beyond
+[Conferences](https://www.youtube.com/playlist?list=PLb2XJjdgBqnrM5B9XqBS9NCuj7etv4eGn)
+[Meetups](https://www.youtube.com/playlist?list=PLb2XJjdgBqnp37APOGuWpNJJNh6cbaZtb)
 
 Check out more videos on our [YouTube.](https://www.youtube.com/channel/UCH8ag3Pm9-FBLKhq9dBBxcw)
 
