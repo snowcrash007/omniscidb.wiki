@@ -11,10 +11,14 @@ Below is a list of community generated resources, how-tos, tutorials and more to
 
 ## Discussion Groups
 
-* [AWS discussion group and topic list](https://community.omnisci.com/topicpages/curatedtopics/csp-aws)
-* [GCP discussion group and topic list](https://community.omnisci.com/topicpages/curatedtopics/csp-gcp)
-* [Azure discussion group and topic list](https://community.omnisci.com/topicpages/curatedtopics/csp-azure)
-* [Docker discussion group and topic list](https://community.omnisci.com/topicpages/curatedtopics/csp-docker)
+### Programming Language 
+* [Python](https://community.omnisci.com/search?executeSearch=true&SearchTerm=python)
+
+### Partner Discussion Groups
+* [AWS discussion group & topic list](https://community.omnisci.com/topicpages/curatedtopics/csp-aws)
+* [GCP discussion group & topic list](https://community.omnisci.com/topicpages/curatedtopics/csp-gcp)
+* [Azure discussion group & topic list](https://community.omnisci.com/topicpages/curatedtopics/csp-azure)
+* [Docker discussion group & topic list](https://community.omnisci.com/topicpages/curatedtopics/csp-docker)
 
 ## Tutorials & Demos
 * 
