@@ -1,8 +1,5 @@
 # Tutorials & Demos
 
-## Getting Started
-* 
-
 ## Technical How-Tos
 * [Improving Connected Car Testing with Vehicle Telematics Analysis](https://www.omnisci.com/blog/improving-connected-car-testing-with-vehicle-telematics-analysis)
 * [Using pymapd to Load Data to OmniSci Cloud](https://www.omnisci.com/blog/using-pymapd-to-load-data-to-omnisci-cloud)
