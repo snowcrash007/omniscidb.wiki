@@ -22,7 +22,7 @@ OmniSci provides pre-built binaries for Linux for stable releases of the project
 
 # Developing OmniSciDB: Table of Contents
 
-- Installation Videos
+- [Installation Videos](#installation-videos)
 - [Building](#building)
 - [Testing](#testing)
 - [Using](#using)
