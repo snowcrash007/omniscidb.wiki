@@ -37,8 +37,7 @@ For complete [download and installation instructions](https://github.com/snowcra
 
 # Downloads and Installation Instructions
 
-## Downloads
-Developers can find a complete list of resources an instructions on downloading and installing OmniSciDB by visiting the [Downloads](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Downloads) page or [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation). 
+Developers can find a complete list of resources, installation instructions, videos and resources for installing OmniSciDB by visiting the [Downloads](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Downloads) page or [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation). 
 
 Additional information on set up can be found by visiting the [Setup](https://github.com/snowcrash007/omniscidb/wiki/Setup) page.
 
