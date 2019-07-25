@@ -35,6 +35,26 @@ For complete [download and installation instructions](https://github.com/snowcra
 | Overview of OmniSciDB| Developer Friendly Technical Documentation | Step-by-step getting started documentation | Important links, community resources and updates |
 ***
 
+# Downloads and Installation Instructions
+
+## Downloads
+Developers can find a complete list of resources an instructions on downloading and installing OmniSciDB by visiting the [Downloads](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Downloads) page or [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation). 
+
+Additional information on set up can be found by visiting the [Setup](https://github.com/snowcrash007/omniscidb/wiki/Setup) page.
+
+### Pre-built binaries for Linux for stable releases of the project:
+
+| Distro | Package type | CPU/GPU | Download Link | Installation Guide |
+| --- | --- | --- | --- | --- |
+| CentOS | RPM | CPU | https://releases.omnisci.com/os/yum/stable/cpu | https://www.omnisci.com/docs/latest/4_centos7-yum-cpu-os-recipe.html |
+| CentOS | RPM | GPU | https://releases.omnisci.com/os/yum/stable/cuda | https://www.omnisci.com/docs/latest/4_centos7-yum-gpu-os-recipe.html |
+| Ubuntu | DEB | CPU | deb https://releases.omnisci.com/os/apt/ stable cpu | https://www.omnisci.com/docs/latest/4_ubuntu-apt-cpu-os-recipe.html |
+| Ubuntu | DEB | GPU | deb https://releases.omnisci.com/os/apt/ stable cuda | https://www.omnisci.com/docs/latest/4_ubuntu-apt-gpu-os-recipe.html |
+| * | tarball | CPU | https://releases.omnisci.com/os/tar/omnisci-os-latest-Linux-x86_64-cpu.tar.gz |  |
+| * | tarball | GPU | https://releases.omnisci.com/os/tar/omnisci-os-latest-Linux-x86_64-cuda.tar.gz |  |
+
+***
+
 # Contributing
 Developers are encouraged to contribute to this open source project. Check out the [Contributing](https://github.com/snowcrash007/omniscidb/wiki/Contributing) page to learn more. 
 
