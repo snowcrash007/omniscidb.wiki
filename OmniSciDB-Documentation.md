@@ -9,7 +9,7 @@
 
 OmniSci provides pre-built binaries for Linux for stable releases of the project:
 
-| Distro | Package type | CPU/GPU | Link | Docs |
+| Distro | Package type | CPU/GPU | DownloadLink | Installation Recipe |
 | --- | --- | --- | --- | --- |
 | CentOS | RPM | CPU | https://releases.omnisci.com/os/yum/stable/cpu | https://www.omnisci.com/docs/latest/4_centos7-yum-cpu-os-recipe.html |
 | CentOS | RPM | GPU | https://releases.omnisci.com/os/yum/stable/cuda | https://www.omnisci.com/docs/latest/4_centos7-yum-gpu-os-recipe.html |
