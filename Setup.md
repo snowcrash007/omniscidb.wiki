@@ -12,7 +12,18 @@
 | -- | -- | --|--|
 | Overview of OmniSciDB| Developer Friendly Technical Documentation | Step-by-step getting started documentation | Important Links, community resources and updates |
 
-# Connectors & Projects
+# APIS, Interfaces & Projects
+## APIS & Interfaces
+* [omnisql](https://www.omnisci.com/docs/latest/3_omnisql.html): omnisql is the client-side SQL console that displays query results for SQL statements you submit to the OmniSciDB Server.
+* [Thrift](https://www.omnisci.com/docs/latest/6_thrift.html): OmniSciDB uses [Apache Thrift](https://thrift.apache.org/) to generate client-side interfaces. Interface definitions can be found in the $OMNISCI_PATH/omnisci.thrift file.
+* JDBC 
+* ODBC
+* Vega
+* RJDBC
+* See also: mapd-connector
+
+
+## Projects
 In addition to OmniSciDB, there are other open source projects that connect to OmniSciDB based on programming language such as Javascript, Python and Julia.
 
 * [MapD connector](https://github.com/omnisci/mapd-connector): A JavaScript library for connecting to a OmniSci GPU database and running queries.
