@@ -12,6 +12,34 @@
 | -- | -- | --|--|
 | Overview of OmniSciDB| Developer Friendly Technical Documentation | Step-by-step getting started documentation | Important Links, community resources and updates |
 
+# Downloads and Installation Instructions
+
+OmniSci provides pre-built binaries for Linux for stable releases of the project:
+
+| Distro | Package type | CPU/GPU | Download Link | Installation Guide |
+| --- | --- | --- | --- | --- |
+| CentOS | RPM | CPU | https://releases.omnisci.com/os/yum/stable/cpu | https://www.omnisci.com/docs/latest/4_centos7-yum-cpu-os-recipe.html |
+| CentOS | RPM | GPU | https://releases.omnisci.com/os/yum/stable/cuda | https://www.omnisci.com/docs/latest/4_centos7-yum-gpu-os-recipe.html |
+| Ubuntu | DEB | CPU | deb https://releases.omnisci.com/os/apt/ stable cpu | https://www.omnisci.com/docs/latest/4_ubuntu-apt-cpu-os-recipe.html |
+| Ubuntu | DEB | GPU | deb https://releases.omnisci.com/os/apt/ stable cuda | https://www.omnisci.com/docs/latest/4_ubuntu-apt-gpu-os-recipe.html |
+| * | tarball | CPU | https://releases.omnisci.com/os/tar/omnisci-os-latest-Linux-x86_64-cpu.tar.gz |  |
+| * | tarball | GPU | https://releases.omnisci.com/os/tar/omnisci-os-latest-Linux-x86_64-cuda.tar.gz |  |
+
+***
+
+## Installation Videos
+### Ubuntu
+* [Installing OmniSci GPU Open Source for Ubuntu Using Apt](https://www.youtube.com/watch?v=I6M-NTdxFOk&list=PLZ1MRxWc9aVB72uRlhdQMaFHOM7YA3SON&index=9)
+* [Installing OmniSci GPU Open Source for Ubuntu With a Tarball](https://www.youtube.com/watch?v=tmHLH_Lt16w&list=PLZ1MRxWc9aVB72uRlhdQMaFHOM7YA3SON&index=10)
+
+### Centos
+* [Installing OmniSci GPU Open Source for CentOS Using Yum](https://www.youtube.com/watch?v=SLrlh6r6cVg&list=PLZ1MRxWc9aVB72uRlhdQMaFHOM7YA3SON&index=11)
+* [Installing OmniSci GPU Open Source for CentOS With a Tarball
+](https://www.youtube.com/watch?v=i4NYp-1qU9g&list=PLZ1MRxWc9aVB72uRlhdQMaFHOM7YA3SON&index=12)
+
+# Partner Marketplaces
+Easily find installation guides, videos, quickstarts and more important resources on how to set up OmniSciDB on public cloud providers such as [AWS](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners#aws), [Google Cloud Platform](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners#google-cloud-platform), [Azure](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners#azure), [Docker](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners#docker) and more on the [Partner](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners) page.
+
 # APIS, Interfaces & Projects
 ## APIS & Interfaces
 * [omnisql](https://www.omnisci.com/docs/latest/3_omnisql.html): omnisql is the client-side SQL console that displays query results for SQL statements you submit to the OmniSciDB Server.
