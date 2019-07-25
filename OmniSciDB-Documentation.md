@@ -26,7 +26,7 @@ OmniSci provides pre-built binaries for Linux for stable releases of the project
 - [Testing](#testing)
 - [Using](#using)
 - [Code Style](#code-style)
-- [Connectors & Projects](#Connectors&Projects)
+- [APIS, Interfaces & Projects](#APIS,Interfaces&Projects)
 - [Resources](#resources)
 - [Contributing](#Contributing)
 - [Need Help?](#NeedHelp?)
@@ -182,7 +182,16 @@ Note: `clang-tidy` may make invalid or overly verbose changes to the source code
 
 Note: the `clang-tidy` target uses the `run-clang-tidy.py` script provided with LLVM, which may depend on `PyYAML`. The target also depends on `jq`, which is used to filter portions of the `compile_commands.json` file.
 
-# Connectors & Projects
+# APIS, Interfaces & Projects
+## APIS & Interfaces
+* [omnisql](https://www.omnisci.com/docs/latest/3_omnisql.html): omnisql is the client-side SQL console that displays query results for SQL statements you submit to the OmniSciDB Server.
+* [Thrift](https://www.omnisci.com/docs/latest/6_thrift.html): OmniSciDB uses [Apache Thrift](https://thrift.apache.org/) to generate client-side interfaces. Interface definitions can be found in the `$OMNISCI_PATH/omnisci.thrift` file.
+* [JDBC](https://www.omnisci.com/docs/latest/6_jdbc.html):OmniSciDB supports [Java Database Connectivity](https://www.oracle.com/technetwork/java/javase/jdbc/index.html) (JDBC) connections. 
+* [ODBC](https://www.omnisci.com/docs/latest/6_odbc.html): Open Database Connectivity (ODBC) is a standard application programming interface (API) for accessing database management systems (DBMS). OmniSciDB supports ODBC connections.
+* [Vega](https://www.omnisci.com/docs/latest/6_vega.html): Vega is a powerful, data-driven tool for specifying visualizations. The JSON Vega specification describes your data source and visualization properties.
+* [RJDBC](https://www.omnisci.com/docs/latest/6_rjdbc.html): OmniSciDB supports the R language using [RJDBC](https://www.rforge.net/RJDBC/). RJDBC is a package implementing DBI in R on the basis of JDBC. This allows the use of any database management system (DBMS) in R through the JDBC interface.
+
+## Projects
 In addition to OmniSciDB, there are other open source projects that connect to OmniSciDB based on programming language such as Javascript, Python and Julia.
 
 * [MapD connector](https://github.com/omnisci/mapd-connector): A JavaScript library for connecting to a OmniSci GPU database and running queries.
