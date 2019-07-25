@@ -1,7 +1,8 @@
-# What is OmniSci?
-[OmniSci](https://www.omnisci.com) maintains the open source OmniSciDB project. 
+OmniSciDB is maintained by [OmniSci](https://www.omnisci.com) 
 
 The OmniSci platform combines an open-source SQL engine (OmniSciDB), server-side rendering (OmniSci Render), and web-based data visualization (OmniSci Immerse) to provide a comprehensive platform for data analysis.
+
+You can learn more about the technical architecture by visiting the [Architecture](https://github.com/snowcrash007/omniscidb/wiki/Architecture/) page.
 
 ![](https://camo.githubusercontent.com/fcb838bb04cbd2aab20cb0070e085f9879e071d0/68747470733a2f2f7777772e6f6d6e697363692e636f6d2f636f6e74656e746173736574732f66346163613463623633656634623762393430643763323964393131316233662f6f735f6d61726b65746563747572652d6469616772616d2e706e67)
 
