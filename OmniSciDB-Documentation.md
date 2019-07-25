@@ -43,6 +43,7 @@ OmniSci provides pre-built binaries for Linux for stable releases of the project
 * [Installing OmniSci GPU Open Source for CentOS With a Tarball
 ](https://www.youtube.com/watch?v=i4NYp-1qU9g&list=PLZ1MRxWc9aVB72uRlhdQMaFHOM7YA3SON&index=12)
 
+Learn more by visiting the [Setup](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation/_edit#downloads-and-installation-instructions) page.
 
 # Building
 
