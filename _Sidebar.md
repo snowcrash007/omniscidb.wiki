@@ -16,7 +16,7 @@
 ## Community 
 * [Join the Community](https://github.com/snowcrash007/omniscidb/wiki/Community-&-Resources)
 * [Tutorials & Demos](https://github.com/snowcrash007/omniscidb/wiki/Tutorials-&-Demos)
-* [Videos](https://www.youtube.com/channel/UCH8ag3Pm9-FBLKhq9dBBxcw)
+* [Videos](https://github.com/snowcrash007/omniscidb/wiki/Tutorials-&-Demos#videos)
 
 ### Contributing
 * [Contributing](https://github.com/snowcrash007/omniscidb/wiki/Contributing)
