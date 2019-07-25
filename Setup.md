@@ -15,10 +15,10 @@
 # APIS, Interfaces & Projects
 ## APIS & Interfaces
 * [omnisql](https://www.omnisci.com/docs/latest/3_omnisql.html): omnisql is the client-side SQL console that displays query results for SQL statements you submit to the OmniSciDB Server.
-* [Thrift](https://www.omnisci.com/docs/latest/6_thrift.html): OmniSciDB uses [Apache Thrift](https://thrift.apache.org/) to generate client-side interfaces. Interface definitions can be found in the $OMNISCI_PATH/omnisci.thrift file.
-* JDBC 
-* ODBC
-* Vega
+* [Thrift](https://www.omnisci.com/docs/latest/6_thrift.html): OmniSciDB uses [Apache Thrift](https://thrift.apache.org/) to generate client-side interfaces. Interface definitions can be found in the `$OMNISCI_PATH/omnisci.thrift` file.
+* [JDBC](https://www.omnisci.com/docs/latest/6_jdbc.html):OmniSciDB supports [Java Database Connectivity](https://www.oracle.com/technetwork/java/javase/jdbc/index.html) (JDBC) connections. 
+* [ODBC](https://www.omnisci.com/docs/latest/6_odbc.html): Open Database Connectivity (ODBC) is a standard application programming interface (API) for accessing database management systems (DBMS). OmniSciDB supports ODBC connections.
+* [Vega](https://www.omnisci.com/docs/latest/6_vega.html): Vega is a powerful, data-driven tool for specifying visualizations. The JSON Vega specification describes your data source and visualization properties.
 * RJDBC
 * See also: mapd-connector
 
