@@ -28,13 +28,12 @@ Additional information about the technical architecture can be found by visiting
 - Perform a Sample Query
 
 For complete [download and installation instructions](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation#downloads-and-installation-instructions), please visit the [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation) page.
-
+***
 # Navigating Around
 | [OmniSciDB](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Overview) | [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation) | [Setup](https://github.com/snowcrash007/omniscidb/wiki/Setup) | [Community & Resources](https://github.com/snowcrash007/omniscidb/wiki/Community-&-Resources) |
 | -- | -- | --|--|
-| -- | -- | --|--|
 | Overview of OmniSciDB| Developer Friendly Technical Documentation | Step-by-step getting started documentation | Important links, community resources and updates |
-
+***
 
 # Contributing
 Developers are encouraged to contribute to this open source project. Check out the [Contributing](https://github.com/snowcrash007/omniscidb/wiki/Contributing) page to learn more. 
