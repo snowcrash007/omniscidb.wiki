@@ -21,27 +21,25 @@ Below is a list of community generated resources, how-tos, tutorials and more to
 * [Docker discussion group & topic list](https://community.omnisci.com/topicpages/curatedtopics/csp-docker)
 
 ## Tutorials & Demos
-* 
+* [Improving Connected Car Testing with Vehicle Telematics Analysis](https://www.omnisci.com/blog/improving-connected-car-testing-with-vehicle-telematics-analysis)
+* [Using pymapd to Load Data to OmniSci Cloud](https://www.omnisci.com/blog/using-pymapd-to-load-data-to-omnisci-cloud)
+* [5 Tips for Big Geospatial Analytics with MapD (OmniSciDB)](https://www.omnisci.com/blog/5-tips-for-big-geospatial-analytics)
+* [Seeing the World with Data: 3D LiDAR with MapD and Uber’s deck.gl](https://www.omnisci.com/blog/3d-lidar-with-mapd-and-ubers-deck-gl)
 
 [Check out more Tutorials & Demos](https://github.com/snowcrash007/omniscidb/wiki/Tutorials-&-Demos)
 
 ## Examples
 
-## Videos
+### Vega
+* [Vega Accumulator](https://www.omnisci.com/docs/latest/6_vegaAccumulatorExample.html#vega-accumulator-example)
+* [Using the source Data Type with Transforms in Vega](https://www.omnisci.com/docs/latest/6_vegaSourceTransformExample.html#vega-source-transform)
+* [OmniSci Vega Editor](http://vega-demo.mapd.com/?_ga=2.54280808.1566361011.1563852215-1420250494.1556667549&_gac=1.158982984.1563502991.CjwKCAjwscDpBRBnEiwAnQ0HQHh4Xis0ScuzIUP798-vaoHeAW0oaGN1fgpUHyeGgpEK4SAn7CbiKBoC53gQAvD_BwE#/examples/geographical/choropleth)
 
-### Architecture Overview
-* [OmniSci Architecture Overview: Data Processing](https://www.youtube.com/watch?v=hNjZtUijGU0): High-level overview of how OmniSciDB processes SQL queries on billions of rows at the speed of curiosity.
-* [OmniSci Architecture Overview: Data Storage](https://www.youtube.com/watch?v=IHoVTlk30h4): High-level overview of how data is stored in OmniSciDB.
+## Videos & Presentations
 
-### Installation Overviews
-#### Ubuntu
-* [Installing OmniSci GPU Open Source for Ubuntu Using Apt](https://www.youtube.com/watch?v=I6M-NTdxFOk&list=PLZ1MRxWc9aVB72uRlhdQMaFHOM7YA3SON&index=9)
-* [Installing OmniSci GPU Open Source for Ubuntu With a Tarball](https://www.youtube.com/watch?v=tmHLH_Lt16w&list=PLZ1MRxWc9aVB72uRlhdQMaFHOM7YA3SON&index=10)
-
-#### Centos
-* [Installing OmniSci GPU Open Source for CentOS Using Yum](https://www.youtube.com/watch?v=SLrlh6r6cVg&list=PLZ1MRxWc9aVB72uRlhdQMaFHOM7YA3SON&index=11)
-* [Installing OmniSci GPU Open Source for CentOS With a Tarball
-](https://www.youtube.com/watch?v=i4NYp-1qU9g&list=PLZ1MRxWc9aVB72uRlhdQMaFHOM7YA3SON&index=12)
+* [OmniSci Community: CalHacks 5.0 at Berkeley](https://www.youtube.com/watch?v=vgmXkEOExYE)
+* [Geospatial Data Today: The Top 3 Ways Geospatial Data is like Snoop Dog](https://www.youtube.com/watch?v=VXKiIsDdWAo)
+* [OmniSci & Vancouver Analytics Meetup](https://www.youtube.com/watch?v=MZBrgQWd61A)
 
 [See More](https://www.youtube.com/channel/UCH8ag3Pm9-FBLKhq9dBBxcw)
 
