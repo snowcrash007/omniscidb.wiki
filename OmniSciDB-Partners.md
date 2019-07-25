@@ -1,6 +1,6 @@
 Our Technology Partners collaborate with us to integrate their products with OmniSci. This includes Public Cloud Partners, OEM Hardware Partners and other 3rd parties.
 
-# Getting Started
+# Getting Started & Installation Guides
 
 * [Docker](#docker)
 * [Google Cloud Platform](#google-cloud-platform)
@@ -26,7 +26,8 @@ For the complete and detailed instructions and additional links, please visit th
 
 For additional information, please view this helpful video on [Installing OmniSci Open Source for CPU with Docker](https://www.youtube.com/watch?v=09jp0XNzAHQ).
 
-Have Questions?
+**Join the Discussion Group**
+
 Join the conversation on the official online community with the [Docker discussion group and topic list](https://community.omnisci.com/topicpages/curatedtopics/csp-docker).
  
 ## Google Cloud Platform
@@ -45,7 +46,8 @@ In order to launch OmniSciDB on Google Cloud Platform (GCP), you must have an ac
 
 For the complete and detailed instructions and additional links, please visit the [Getting Started with OmniSci and Google Cloud Platform](https://www.omnisci.com/docs/latest/4_get_started_gcp.html) page.
 
-Have Questions?
+**Join the Discussion Group**
+
 Join the conversation on the official online community with the [GCP discussion group and topic list](https://community.omnisci.com/topicpages/curatedtopics/csp-gcp).
 
 ## AWS
@@ -63,7 +65,8 @@ These are brief instructions that skip to specific tasks you must perform to dep
 
 For the complete instructions and additional links, please visit the [Getting Started with OmniSci and AWS](https://www.omnisci.com/docs/latest/4_get_started_aws_ami.html) page.
 
-Have Questions?
+**Join the Discussion Group**
+
 Join the conversation on the official online community with the [AWS discussion group and topic list](https://community.omnisci.com/topicpages/curatedtopics/csp-aws).
 
 ## Azure
@@ -89,7 +92,8 @@ Next, follow [standard OmniSci installation instructions](https://www.omnisci.co
 
 For the complete instructions with screenshots, please visit the [Getting Started with OmniSci and Azure](https://www.omnisci.com/docs/latest/4_get_started_azure.html) page.
 
-Have Questions?
+**Join the Discussion Group**
+
 Join the conversation on the official online community with the [Azure discussion group and topic list](https://community.omnisci.com/topicpages/curatedtopics/csp-azure).
 
 # Become a Partner
