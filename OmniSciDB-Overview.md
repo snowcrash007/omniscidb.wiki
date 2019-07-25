@@ -26,7 +26,7 @@ OmniSciDB is open source and encourages contribution and innovation from a globa
 # Contributing
 Developers are encouraged to contribute to this open source project. Check out the [Contributing](https://github.com/snowcrash007/omniscidb/wiki/Contributing) page to learn more. 
 
-## Need Help?
+# Need Help?
 If you have questions and would like to connect with the maintainers of this open source project, please visit the official [online forum and community.](https://community.omnisci.com/home)
 
 # Copyright & License
