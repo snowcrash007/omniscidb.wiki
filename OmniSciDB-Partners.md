@@ -1,7 +1,3 @@
-# Current Partners
-
-![AWS](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwj4nOqhnM_jAhVdHzQIHStIAtEQjRx6BAgBEAU&url=https%3A%2F%2Fwww.pinclipart.com%2Fpindetail%2Fooohxx_aws-black-logo-amazon-rekognition-clipart%2F&psig=AOvVaw3j2aH_bZ55ihoqjvtUc1-0&ust=1564114853806235)
-
 # Getting Started
 
 * [Docker](#docker)
