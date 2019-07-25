@@ -50,6 +50,10 @@ Reviews happen regularly during weekdays. If you notice that your pull request h
 ## How to Get Your Pull Request Merged
 Based on scheduling and resource availability, it is possible to experience some wait time before your pull request is approved and merged.
 
+# Code Style
+
+Contributed code should compile without generating warnings by recent compilers on most Linux distributions. Changes to the code should follow the [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+
 # Contributor License Agreement (CLA)
 In order to clarify the intellectual property license granted with Contributions from any person or entity, OmniSci must have a Contributor License Agreement ("CLA") on file that has been signed by each Contributor, indicating agreement to the [Contributor License Agreement](CLA.txt). 
 
