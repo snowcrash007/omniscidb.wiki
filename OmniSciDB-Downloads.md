@@ -1,6 +1,13 @@
 # Downloads and Installation Instructions
 
-OmniSci provides pre-built binaries for Linux for stable releases of the project:
+| [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation)| [Contributing](https://github.com/snowcrash007/omniscidb/wiki/Contributing) | [Partner Marketplaces](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners) | [Tutorials & Demos](https://github.com/snowcrash007/omniscidb/wiki/Tutorials-&-Demos) |
+| -- | -- | --|--|
+| Overview of OmniSciDB| Developer Friendly Technical Documentation | Step-by-step getting started documentation | Important Links, community resources and updates |
+
+#Downloads
+Below you will find a complete list of resources an instructions on downloading OmniSciDB.
+
+## Pre-built binaries for Linux for stable releases of the project:
 
 | Distro | Package type | CPU/GPU | Download Link | Installation Guide |
 | --- | --- | --- | --- | --- |
@@ -31,8 +38,3 @@ Easily find installation guides, videos, quickstarts and more important resource
 # Tutorials & Demos
 
 Check out a complete list of tutorials and live interactive demos by visiting our [Tutorials & Demos](https://github.com/snowcrash007/omniscidb/wiki/Tutorials-&-Demos) page.
-
-# Additional Resources
-| [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation)| [Contributing](https://github.com/snowcrash007/omniscidb/wiki/Contributing) | [Partner Marketplaces](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners) | [Tutorials & Demos](https://github.com/snowcrash007/omniscidb/wiki/Tutorials-&-Demos) |
-| -- | -- | --|--|
-| Overview of OmniSciDB| Developer Friendly Technical Documentation | Step-by-step getting started documentation | Important Links, community resources and updates |
