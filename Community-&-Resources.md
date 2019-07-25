@@ -54,7 +54,7 @@ In addition to OmniSciDB, there are other open source projects that connect to O
 
 Check out the [Documentation](https://github.com/snowcrash007/omniscidb/wiki/Documentation) page for a complete list of all [APIs, Interfaces and Projects](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation#apis-interfaces--projects).
 
-## More Resources
+# More Resources
 * How-tos, code snippets and more on the [OmniSci Blog](https://www.omnisci.com/blog/)
 * Need a data set to practice with? Search the [Data Set Library](https://community.omnisci.com/browse/new-item2)
 * [OmniSci Platform Documentation](https://www.omnisci.com/docs/latest/)
