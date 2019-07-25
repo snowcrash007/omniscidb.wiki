@@ -47,8 +47,9 @@ In order to get started with OmniSciDB on Azure, you must have a Microsoft Azure
 
 ### Quickstart for OmniSciDB and Azure
 
-* [Configure Your OmniSci instance](https://www.omnisci.com/docs/latest/4_get_started_azure.html#launching-your-instance)
-* Log in to you Microsoft Azure portal.
+Get started by configuring your OmniSci instance.
+
+* Log in to your Microsoft Azure portal.
 * On the left side menu, create a Resource group, or use one that your organization has created.
 * On the left side menu, click Virtual machines, and then click Add.
 * Create your virtual machine.
