@@ -10,7 +10,7 @@ Omnisci provides a comprehensive platform for data analysis.
 * [OmniSci Render](https://www.omnisci.com/docs/latest/1_overview.html): server-side rendering, and 
 * [OmniSci Immerse](https://www.omnisci.com/docs/latest/3_0_analytics.html): web-based data visualization 
 
-For a complete overview, please visit the [OmniSci website](https://www.omnisci.com/docs/latest/1_overview.html)
+For a complete overview, please visit the [OmniSci website.](https://www.omnisci.com/docs/latest/1_overview.html)
 
 # Video Overview
 * [OmniSci Architecture Overview - Data Processing](https://www.youtube.com/watch?v=hNjZtUijGU0): High-level overview of how OmniSciDB processes SQL queries on billions of rows at the speed of curiosity.
