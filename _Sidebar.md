@@ -6,6 +6,7 @@
 * [Architecture](https://github.com/snowcrash007/omniscidb/wiki/Architecture)
 
 ## Building
+* [Downloads](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Downloads)
 * [Setup](https://github.com/snowcrash007/omniscidb/wiki/Setup)
 * [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation)
 * [Dependencies](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Dependencies)
