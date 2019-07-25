@@ -48,6 +48,9 @@ Check out more interactive demos using OmniSciDB by visiting the [OmniSci websit
 * [Installing OmniSci GPU Open Source for CentOS With a Tarball
 ](https://www.youtube.com/watch?v=i4NYp-1qU9g&list=PLZ1MRxWc9aVB72uRlhdQMaFHOM7YA3SON&index=12)
 
+## Working with Data
+* [Loading data into the OmniSciDB](https://www.youtube.com/watch?time_continue=91&v=4nXKaj-IUN0)
+
 Check out more educational videos on [YouTube.](https://www.youtube.com/channel/UCH8ag3Pm9-FBLKhq9dBBxcw)
 
 # More Resources
