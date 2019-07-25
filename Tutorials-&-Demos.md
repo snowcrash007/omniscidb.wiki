@@ -25,6 +25,8 @@ Telematics is a rapidly growing use case for IoT and Big Data, and we wanted to 
 
 Check out more interactive demos using OmniSciDB by visiting the [OmniSci website.](https://www.omnisci.com/demos)
 
+# Examples
+
 ## Vega
 * [Vega Accumulator](https://www.omnisci.com/docs/latest/6_vegaAccumulatorExample.html#vega-accumulator-example)
 * [Using the source Data Type with Transforms in Vega](https://www.omnisci.com/docs/latest/6_vegaSourceTransformExample.html#vega-source-transform)
