@@ -1,5 +1,6 @@
 #Google Cloud Platform
-In order to launch OmniSciDB on Google Cloud Platform (GCP), you must have an account.
+
+In order to launch OmniSciDB on Google Cloud Platform (GCP), you must have an account. By going through the Quickstart below, you will be prompted to sign up if you do not already have an account.
 
 ## Quickstart for Google Cloud Platform and OmniSciDB
 * Launch OmniSci on Google Cloud Platform by selecting and configuring a GPU-enabled instance. Search for OmniSci on the omnisci-launcher-public project on Google Cloud Platform, and select a solution.
