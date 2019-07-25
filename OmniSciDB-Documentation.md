@@ -173,7 +173,7 @@ where `HyperInteractive` is the default password. The default user `admin` is as
 
 # Working With Data
 
-Now that you're ready to start building, you can insert a sample dataset by running the `insert_sample_data` script in a new terminal:
+Now that you're ready to start working with data, you can insert a sample dataset by running the `insert_sample_data` script in a new terminal:
 
     ../insert_sample_data
 
