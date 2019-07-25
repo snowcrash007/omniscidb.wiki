@@ -20,11 +20,8 @@ With native SQL support, OmniSciDB returns query results hundreds of times faste
 ## Geospatial Data
 OmniSciDB can store and query data using native Open Geospatial Consortium (OGC) types, including POINT, LINESTRING, POLYGON, and MULTIPOLYGON. With geo type support, you can query geo data at scale using special geospatial functions. Using the power of GPU processing, you can quickly and interactively calculate distances between two points and intersections between objects.
 
-## Open Source
-OmniSciDB is open source and encourages contribution and innovation from a global community of users. It is available under the Apache 2.0 license, along with components like a Python interface (pymapd) and JavaScript infrastructure (mapd-connector, mapd-charting).
-
 # Contributing
-Developers are encouraged to contribute to this open source project. Check out the [Contributing](https://github.com/snowcrash007/omniscidb/wiki/Contributing) page to learn more. 
+OmniSciDB is open source and developers are encouraged to contribute to this open source project. Check out the [Contributing](https://github.com/snowcrash007/omniscidb/wiki/Contributing) page to learn more. 
 
 # Need Help?
 If you have questions and would like to connect with the maintainers of this open source project, please visit the official [online forum and community.](https://community.omnisci.com/home)
