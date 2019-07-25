@@ -41,7 +41,7 @@ Below is a list of community generated resources, how-tos, tutorials and more to
 * [Geospatial Data Today: The Top 3 Ways Geospatial Data is like Snoop Dog](https://www.youtube.com/watch?v=VXKiIsDdWAo)
 * [OmniSci & Vancouver Analytics Meetup](https://www.youtube.com/watch?v=MZBrgQWd61A)
 
-[See More](https://www.youtube.com/channel/UCH8ag3Pm9-FBLKhq9dBBxcw)
+Check out more videos on our [YouTube.](https://www.youtube.com/channel/UCH8ag3Pm9-FBLKhq9dBBxcw)
 
 # More Open Source Projects
 In addition to OmniSciDB, there are other open source projects that connect to OmniSciDB based on programming language such as Javascript, Python and Julia.
