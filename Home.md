@@ -12,6 +12,8 @@ Brief Explanation of Architecture:
 
 * 
 
+This Open source project does not require a license, and does not include OmniSci Immerse.
+
 For more information, please see the [Architecture](https://github.com/snowcrash007/omniscidb/wiki/Architecture) page for more detail.
 
 # Quickstart
