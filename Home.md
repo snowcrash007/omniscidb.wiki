@@ -12,13 +12,11 @@ Brief Explanation of Architecture:
 
 * [OmniSciDB](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Overview): an open-source SQL engine, 
 * [OmniSci Render](https://www.omnisci.com/docs/latest/1_overview.html): server-side rendering, and 
-* [OmniSci Immerse](https://www.omnisci.com/docs/latest/3_0_analytics.html): web-based data visualization 
+* [OmniSci Immerse](https://www.omnisci.com/docs/latest/3_0_analytics.html): web-based data visualization. This Open source project does not require a license, and does not include OmniSci Immerse.
 
-For a complete overview, please visit the [OmniSci website.](https://www.omnisci.com/docs/latest/1_overview.html)
+For a complete and detailed overview, please visit the [OmniSci website.](https://www.omnisci.com/docs/latest/1_overview.html)
 
-This Open source project does not require a license, and does not include OmniSci Immerse.
-
-For more information, please see the [Architecture](https://github.com/snowcrash007/omniscidb/wiki/Architecture) page for more detail.
+Additional information about the technical architecture can be found by visiting the [Architecture](https://github.com/snowcrash007/omniscidb/wiki/Architecture) page.
 
 # Quickstart
 
