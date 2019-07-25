@@ -28,8 +28,6 @@ Below is a list of community generated resources, how-tos, tutorials and more to
 
 [Check out more Tutorials & Demos](https://github.com/snowcrash007/omniscidb/wiki/Tutorials-&-Demos)
 
-## Examples
-
 ### Vega
 * [Vega Accumulator](https://www.omnisci.com/docs/latest/6_vegaAccumulatorExample.html#vega-accumulator-example)
 * [Using the source Data Type with Transforms in Vega](https://www.omnisci.com/docs/latest/6_vegaSourceTransformExample.html#vega-source-transform)
