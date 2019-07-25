@@ -5,10 +5,10 @@
 
 # Downloads and Installation Instructions
 
-#Downloads
-Below you will find a complete list of resources an instructions on downloading OmniSciDB.
+## Downloads
+Below you will find a complete list of resources an instructions on downloading and installing OmniSciDB. Additional information on set up can be found by visiting the [Setup](https://github.com/snowcrash007/omniscidb/wiki/Setup) page.
 
-## Pre-built binaries for Linux for stable releases of the project:
+### Pre-built binaries for Linux for stable releases of the project:
 
 | Distro | Package type | CPU/GPU | Download Link | Installation Guide |
 | --- | --- | --- | --- | --- |
