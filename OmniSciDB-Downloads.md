@@ -1,7 +1,7 @@
 
 | [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation)|  [Setup](https://github.com/snowcrash007/omniscidb/wiki/Setup) | [Partner Marketplaces](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners) | [Tutorials & Demos](https://github.com/snowcrash007/omniscidb/wiki/Tutorials-&-Demos) |
 | -- | -- | --|--|
-| Overview of OmniSciDB| Developer Friendly Technical Documentation | Step-by-step getting started documentation | Important Links, community resources and updates |
+| Developer Friendly Technical Documentation | Step-by-step getting started documentation | Interactive Demos & Tutorials | Important Links, community resources and updates |
 
 # Downloads and Installation Instructions
 
