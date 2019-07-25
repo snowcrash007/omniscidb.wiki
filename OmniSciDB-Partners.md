@@ -6,10 +6,15 @@
 
 # Getting Started
 
+* [Docker](#docker)
 * [Google Cloud Platform](#google-cloud-platform)
 * [AWS](#aws)
 * [Azure](#azure)
 
+## Docker
+
+For additional information, please view this helpful video on [Installing OmniSci Open Source for CPU with Docker](https://www.youtube.com/watch?v=09jp0XNzAHQ).
+ 
 ## Google Cloud Platform
 
 In order to launch OmniSciDB on Google Cloud Platform (GCP), you must have an account. By going through the Quickstart below, you will be prompted to sign up if you do not already have an account.
@@ -63,7 +68,6 @@ The Azure-specific configuration is complete.
 Next, follow [standard OmniSci installation instructions](https://www.omnisci.com/docs/latest/4_installation_recipes.html) for your Linux distribution and installation method.
 
 For the complete instructions with screenshots, please visit the [Getting Started with OmniSci and Azure](https://www.omnisci.com/docs/latest/4_get_started_azure.html) page.
-
 
 # Become a Partner
 Interested in becoming an OmniSci Partner? Learn more about [partnerships](https://www.omnisci.com/company/partners) and apply to become a partner.
