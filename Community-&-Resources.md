@@ -5,8 +5,8 @@
 | -- | -- | --|--|
 | -- | -- | --|--|
 | Ask questions, join discussion groups | Meetups, conferences, usergroups and more | Start contributing to this open source project | Learn more about our partnerships with companies like AWS, Azure or Google Cloud.|
+***
 
-# Where To Find Help and Support
 Below is a list of community generated resources, how-tos, tutorials and more to help you get started and keep building with [OmniSciDB](http://www.github.com/omnisci/omniscidb).
 
 ## Discussion Groups
