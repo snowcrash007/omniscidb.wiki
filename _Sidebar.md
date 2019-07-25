@@ -15,6 +15,7 @@
 
 ## Community 
 * [Join the Community](https://github.com/snowcrash007/omniscidb/wiki/Community-&-Resources)
+* [Community Forum](https://community.omnisci.com/home
 * [Tutorials & Demos](https://github.com/snowcrash007/omniscidb/wiki/Tutorials-&-Demos)
 * [Videos](https://github.com/snowcrash007/omniscidb/wiki/Tutorials-&-Demos#videos)
 
@@ -22,6 +23,3 @@
 * [Contributing](https://github.com/snowcrash007/omniscidb/wiki/Contributing)
 * [Contribution Wishlist](https://github.com/omnisci/omniscidb/contribute)
 * [Roadmap](https://github.com/snowcrash007/omniscidb/wiki/Roadmap)
-
-## Need Help?
-* [Post questions to the official Community Forum](https://community.omnisci.com/home)
