@@ -8,7 +8,7 @@ OmniSciDB is an open-source, GPU-accelerated database that is the foundation of 
 
 ![OmniSciDB Architecture](https://www.omnisci.com/contentassets/f4aca4cb63ef4b7b940d7c29d9111b3f/os_marketecture-diagram.png)
 
-Brief Explanation of Architecture:
+## Brief Explanation of Architecture:
 
 * [OmniSciDB](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Overview): an open-source SQL engine, 
 * [OmniSci Render](https://www.omnisci.com/docs/latest/1_overview.html): server-side rendering, and 
