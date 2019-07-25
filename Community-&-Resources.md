@@ -9,6 +9,13 @@
 # Need Help?
 Below is a list of community generated resources, how-tos, tutorials and more to help you get started and keep building with [OmniSciDB](http://www.github.com/omnisci/omniscidb).
 
+## Discussion Groups
+
+* [AWS discussion group and topic list](https://community.omnisci.com/topicpages/curatedtopics/csp-aws)
+* [GCP discussion group and topic list](https://community.omnisci.com/topicpages/curatedtopics/csp-gcp)
+* [Azure discussion group and topic list](https://community.omnisci.com/topicpages/curatedtopics/csp-azure)
+* [Docker discussion group and topic list](https://community.omnisci.com/topicpages/curatedtopics/csp-docker)
+
 ## Tutorials & Demos
 * 
 
