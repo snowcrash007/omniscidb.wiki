@@ -1,6 +1,6 @@
 ![OmniSci Community](https://higherlogicdownload.s3.amazonaws.com/OMNISCI/e0becb6e-0191-475a-a21a-16083f6bfd06/UploadedImages/theme/omnilogo1b.png)
 
-# Welcome to the OmniSciDB Community!
+# Welcome to the OmniSci Community!
 | [Community Forum](https://community.omnisci.com/)| [Events](https://community.omnisci.com/events/calendar)  | [Contributing](https://github.com/snowcrash007/omniscidb/wiki/Contributing) | [Partner Marketplaces](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners) |
 | -- | -- | --|--|
 | -- | -- | --|--|
@@ -21,12 +21,14 @@ Below is a list of community generated resources, how-tos, tutorials and more to
 
 [See More](https://www.youtube.com/channel/UCH8ag3Pm9-FBLKhq9dBBxcw)
 
-# Connectors & Projects
+# More Open Source Projects
 In addition to OmniSciDB, there are other open source projects that connect to OmniSciDB based on programming language such as Javascript, Python and Julia.
 
 * [MapD connector](https://github.com/omnisci/mapd-connector) A JavaScript library for connecting to a OmniSci GPU database and running queries.
 * [PyMapD](https://github.com/omnisci/pymapd) Python client for OmniSci GPU-accelerated SQL engine and analytics platform
 * [OmniSci.jl](https://github.com/omnisci/OmniSci.jl) Julia client for OmniSci GPU-accelerated SQL engine and analytics platform.
+
+Check out the Documentation page for a complete list of all [APIs, Interfaces and Projects](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation#APIS,Interfaces&Projects).
 
 ## More Resources
 * How-tos, code snippets and more on the [OmniSci Blog](https://www.omnisci.com/blog/)
