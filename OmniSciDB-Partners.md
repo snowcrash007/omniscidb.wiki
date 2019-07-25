@@ -1,6 +1,6 @@
 Our Technology Partners collaborate with us to integrate their products with OmniSci. This includes Public Cloud Partners, OEM Hardware Partners and other 3rd parties.
 
-# Getting Started & Installation Guides
+# Quickstart Guides
 
 * [Docker](#docker)
 * [Google Cloud Platform](#google-cloud-platform)
