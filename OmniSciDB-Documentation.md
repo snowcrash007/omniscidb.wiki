@@ -26,7 +26,7 @@ OmniSci provides pre-built binaries for Linux for stable releases of the project
 - [Testing](#testing)
 - [Using](#using)
 - [Code Style](#code-style)
-- [APIS, Interfaces & Projects](#APISInterfacesProjects)
+- [APIS, Interfaces & Projects](#apis-interfaces--projects)
 - [Resources](#resources)
 - [Contributing](#Contributing)
 - [Need Help?](#NeedHelp?)
