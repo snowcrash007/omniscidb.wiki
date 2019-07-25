@@ -19,8 +19,8 @@ The Docker CPU install requires the least preparation and configuration of the a
 ### GPU
 Docker GPU installation requires additional preparation to enable the Docker container to take advantage of the NVIDIA cards on the host machine.
 
-* Docker EE GPU for Apt Installation Recipe
-* Docker OS GPU for Apt Installation Recipe
+* [Docker EE GPU for Apt Installation Recipe](https://www.omnisci.com/docs/latest/4_docker_gpu_ee_apt_recipe.html)
+* [Docker OS GPU for Apt Installation Recipe](https://www.omnisci.com/docs/latest/4_docker_gpu_os_apt_recipe.html)
 
 For the complete and detailed instructions and additional links, please visit the [Getting Started with OmniSci and Docker](https://www.omnisci.com/docs/latest/4_docker.html) page. 
 
