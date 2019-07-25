@@ -1,10 +1,18 @@
 # What is OmniSci?
-[OmniSci](https://www.omnisci.com) supports and maintains the open source OmniSciDB project. OmniSci is an analytics platform that leverages the processing power of GPUs alongside traditional CPUs to achieve high performance. OmniSci combines an open-source SQL engine (OmniSciDB), server-side rendering (OmniSci Render), and web-based data visualization (OmniSci Immerse) to provide a comprehensive platform for data analysis.
+[OmniSci](https://www.omnisci.com) maintains the open source OmniSciDB project. 
+
+The OmniSci platform combines an open-source SQL engine (OmniSciDB), server-side rendering (OmniSci Render), and web-based data visualization (OmniSci Immerse) to provide a comprehensive platform for data analysis.
 
 ![](https://camo.githubusercontent.com/fcb838bb04cbd2aab20cb0070e085f9879e071d0/68747470733a2f2f7777772e6f6d6e697363692e636f6d2f636f6e74656e746173736574732f66346163613463623633656634623762393430643763323964393131316233662f6f735f6d61726b65746563747572652d6469616772616d2e706e67)
 
 # What is OmniSciDB?
-The foundation of the platform is OmniSciDB, an open-source, GPU-accelerated database. OmniSciDB harnesses GPU processing power and returns SQL query results in milliseconds, even on tables with billions of rows. OmniSciDB delivers high performance with rapid query compilation, query vectorization, and advanced memory management.
+OmniSciDB is an open-source, GPU-accelerated database that is the foundation of the OmniSci platform. OmniSciDB harnesses GPU processing power and returns SQL query results in milliseconds, even on tables with billions of rows. 
+
+OmniSciDB is designed to deliver: 
+* high performance, 
+* rapid query compilation, 
+* query vectorization, and 
+* advanced memory management
 
 ## Native SQL
 With native SQL support, OmniSciDB returns query results hundreds of times faster than CPU-only analytical database platforms. Use your existing SQL knowledge to query data. You can use the standalone SQL engine with the command line, or the SQL editor that is part of the OmniSci Immerse visual analytics interface. Your SQL query results can output to OmniSci Immerse or to third-party software such as Birst, Power BI, Qlik, or Tableau.
