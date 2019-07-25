@@ -21,7 +21,7 @@
 Telematics is a rapidly growing use case for IoT and Big Data, and we wanted to demonstrate that OmniSci can be used to collect and analyze telematics data in real-time. We used a combination of open source tools to generate, capture, process, analyze, and chart the data from a Formula 1 racing simulation.
 ![](https://higherlogicdownload.s3.amazonaws.com/OMNISCI/e0becb6e-0191-475a-a21a-16083f6bfd06/UploadedImages/Library/F1.png)
 
-[**Learn More**](https://community.omnisci.com/topicpages/curatedtopics/tech-f1)
+[**Learn More**](https://community.omnisci.com/topicpages/curatedtopics/tech-f1) about the F1 Demo.
 
 Check out more interactive demos using OmniSciDB by visiting the [OmniSci website.](https://www.omnisci.com/demos)
 
