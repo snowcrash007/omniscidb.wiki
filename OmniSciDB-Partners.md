@@ -10,6 +10,9 @@ Our Technology Partners collaborate with us to integrate their products with Omn
 For a complete list of partners, [please visit the OmniSci website](https://www.omnisci.com/company/partners).
 
 ## Docker
+
+### Quickstart for OmniSciDB and Docker
+
 ### CPU
 The Docker CPU install requires the least preparation and configuration of the available installation choices.
 
