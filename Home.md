@@ -4,13 +4,17 @@ OmniSciDB, formerly MapD Core, is an open source SQL-based, relational, columnar
 In this wiki you will find documentation, resources and updates for developers working with (or contributing to) the [OmniSciDB project](https://github.com/omnisci/omniscidb/). 
 
 # OmniSciDB Overview
-OmniSciDB is the core database in 
+OmniSciDB is an open-source, GPU-accelerated database that is the foundation of the OmniSci platform.  
 
 ![OmniSciDB Architecture](https://www.omnisci.com/contentassets/f4aca4cb63ef4b7b940d7c29d9111b3f/os_marketecture-diagram.png)
 
 Brief Explanation of Architecture:
 
-* 
+* [OmniSciDB](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Overview): an open-source SQL engine, 
+* [OmniSci Render](https://www.omnisci.com/docs/latest/1_overview.html): server-side rendering, and 
+* [OmniSci Immerse](https://www.omnisci.com/docs/latest/3_0_analytics.html): web-based data visualization 
+
+For a complete overview, please visit the [OmniSci website.](https://www.omnisci.com/docs/latest/1_overview.html)
 
 This Open source project does not require a license, and does not include OmniSci Immerse.
 
