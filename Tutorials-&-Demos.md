@@ -5,6 +5,11 @@
 
 ## Examples
 
+### Vega
+* [Vega Accumulator](https://www.omnisci.com/docs/latest/6_vegaAccumulatorExample.html#vega-accumulator-example)
+* [Using the source Data Type with Transforms in Vega](https://www.omnisci.com/docs/latest/6_vegaSourceTransformExample.html#vega-source-transform)
+* [OmniSci Vega Editor](http://vega-demo.mapd.com/?_ga=2.54280808.1566361011.1563852215-1420250494.1556667549&_gac=1.158982984.1563502991.CjwKCAjwscDpBRBnEiwAnQ0HQHh4Xis0ScuzIUP798-vaoHeAW0oaGN1fgpUHyeGgpEK4SAn7CbiKBoC53gQAvD_BwE#/examples/geographical/choropleth)
+
 ## More Resources
 * How-tos, code snippets and more on the [OmniSci Blog](https://www.omnisci.com/blog/)
 * Need a data set to practice with? Search the [Data Set Library](https://community.omnisci.com/browse/new-item2)
