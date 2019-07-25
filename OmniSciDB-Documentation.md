@@ -22,6 +22,7 @@ OmniSci provides pre-built binaries for Linux for stable releases of the project
 
 # Developing OmniSciDB: Table of Contents
 
+- Installation Videos
 - [Building](#building)
 - [Testing](#testing)
 - [Using](#using)
@@ -31,6 +32,17 @@ OmniSci provides pre-built binaries for Linux for stable releases of the project
 - [Contributing](#Contributing)
 - [Need Help?](#NeedHelp?)
 - [License](#license)
+
+# Installation Videos
+## Ubuntu
+* [Installing OmniSci GPU Open Source for Ubuntu Using Apt](https://www.youtube.com/watch?v=I6M-NTdxFOk&list=PLZ1MRxWc9aVB72uRlhdQMaFHOM7YA3SON&index=9)
+* [Installing OmniSci GPU Open Source for Ubuntu With a Tarball](https://www.youtube.com/watch?v=tmHLH_Lt16w&list=PLZ1MRxWc9aVB72uRlhdQMaFHOM7YA3SON&index=10)
+
+## Centos
+* [Installing OmniSci GPU Open Source for CentOS Using Yum](https://www.youtube.com/watch?v=SLrlh6r6cVg&list=PLZ1MRxWc9aVB72uRlhdQMaFHOM7YA3SON&index=11)
+* [Installing OmniSci GPU Open Source for CentOS With a Tarball
+](https://www.youtube.com/watch?v=i4NYp-1qU9g&list=PLZ1MRxWc9aVB72uRlhdQMaFHOM7YA3SON&index=12)
+* [Installing OmniSci CPU Open Source for Ubuntu Using Apt](https://www.youtube.com/watch?v=JLQuMGZ_OQs&list=PLZ1MRxWc9aVB72uRlhdQMaFHOM7YA3SON&index=13)
 
 # Building
 
