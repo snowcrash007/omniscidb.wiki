@@ -25,9 +25,14 @@ Docker GPU installation requires additional preparation to enable the Docker con
 * [Docker EE GPU for Apt Installation Recipe](https://www.omnisci.com/docs/latest/4_docker_gpu_ee_apt_recipe.html)
 * [Docker OS GPU for Apt Installation Recipe](https://www.omnisci.com/docs/latest/4_docker_gpu_os_apt_recipe.html)
 
-For the complete and detailed instructions and additional links, please visit the [Getting Started with OmniSci and Docker](https://www.omnisci.com/docs/latest/4_docker.html) page. 
+Additional resources:
+* [Docker and nvidia-docker Installation](https://github.com/snowcrash007/omniscidb/tree/master/docker)
+* [Building OmniSci container](https://github.com/snowcrash007/omniscidb/tree/master/docker#building-omnisci-container)
+* [Running OmniSci inside a container](https://github.com/snowcrash007/omniscidb/tree/master/docker#running-omnisci-inside-a-container)
 
-For additional information, please view this helpful video on [Installing OmniSci Open Source for CPU with Docker](https://www.youtube.com/watch?v=09jp0XNzAHQ).
+* Complete and detailed instructions and additional links, please visit the [Getting Started with OmniSci and Docker](https://www.omnisci.com/docs/latest/4_docker.html) page. 
+
+* Additional information, please view this helpful video on [Installing OmniSci Open Source for CPU with Docker](https://www.youtube.com/watch?v=09jp0XNzAHQ).
 
 **Join the Discussion Group**
 
