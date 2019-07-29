@@ -201,6 +201,9 @@ COPY TO
 
 Access a table of available properties in the optional WITH clause and more detailed instructions on the [OmniSci documentation](https://www.omnisci.com/docs/latest/6_exporting_data.html).
 
+## Adding Benchmarks
+In order to report performance of queries or data import, you can use [MapD Benchmark Script](https://github.com/snowcrash007/omniscidb/tree/master/Benchmarks). These Python scripts leverage [pymapd](https://github.com/omnisci/pymapd) to query OmniSciDB.
+
 # Code Style
 
 Contributed code should compile without generating warnings by recent compilers on most Linux distributions. Changes to the code should follow the [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
