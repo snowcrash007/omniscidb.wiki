@@ -108,6 +108,8 @@ Finally run the tests:
     export ASAN_OPTIONS=alloc_dealloc_mismatch=0:handle_segv=0
     make sanity_tests
 
+Additional testing and test scripts can be found by visiting [Tests](https://github.com/snowcrash007/omniscidb/tree/master/Tests) folder.
+
 ## ThreadSanitizer
 
 [ThreadSanitizer](https://github.com/google/sanitizers/wiki/ThreadSanitizerCppManual) can be activated by setting the `ENABLE_TSAN` CMake flag in a fresh build directory. At this time CUDA must also be disabled. In an empty build directory run CMake and compile:
