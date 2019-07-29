@@ -15,6 +15,7 @@
 * [Using](#using)
 * [Working With Data](#working-with-data)
 * [Code Style](#code-style)
+* [Developing With Specific Programming Languages](#specific-programming-languages)
 * [APIS, Interfaces & Projects](#apis-interfaces--projects)
 * [Resources](#resources)
 * [Contributing](#Contributing)
@@ -206,6 +207,9 @@ Access a table of available properties in the optional WITH clause and more deta
 ## Adding Benchmarks
 In order to report performance of queries or data import, you can use [MapD Benchmark Script](https://github.com/snowcrash007/omniscidb/tree/master/Benchmarks). These Python scripts leverage [pymapd](https://github.com/omnisci/pymapd) to query OmniSciDB.
 
+## Adding Logger
+Learn more about how to add a logger to OmniSciDB by using instructions in [Logger.md](https://github.com/snowcrash007/omniscidb/blob/master/docs/Logger.md).
+
 # Code Style
 
 Contributed code should compile without generating warnings by recent compilers on most Linux distributions. Changes to the code should follow the [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
@@ -230,6 +234,16 @@ Note: `clang-tidy` may make invalid or overly verbose changes to the source code
 
 Note: the `clang-tidy` target uses the `run-clang-tidy.py` script provided with LLVM, which may depend on `PyYAML`. The target also depends on `jq`, which is used to filter portions of the `compile_commands.json` file.
 
+# Specific Programming Languages
+
+## Java
+
+Overview:
+* [JDBC Overview](https://github.com/snowcrash007/omniscidb/tree/master/java/omniscijdbc)
+* [Thrift](https://github.com/snowcrash007/omniscidb/tree/master/java/thrift)
+* [Utility](https://github.com/snowcrash007/omniscidb/tree/master/java/utility)
+
+For more resources, please visit the primary resources for [Java](https://github.com/snowcrash007/omniscidb/tree/master/java).
 
 # APIS, Interfaces & Projects
 ## APIS & Interfaces
