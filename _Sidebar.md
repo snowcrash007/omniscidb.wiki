@@ -2,25 +2,25 @@
 
 ## Introduction
 
-* [OmniSciDB Overview](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Overview)
-* [Architecture](https://github.com/snowcrash007/omniscidb/wiki/Architecture)
+* [OmniSciDB Overview](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Overview)
+* [Architecture](https://github.com/omnisci/omniscidb/wiki/Architecture)
 
 ## Building
-* [Downloads](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Downloads)
-* [Setup](https://github.com/snowcrash007/omniscidb/wiki/Setup)
-* [Documentation](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Documentation)
-* [Dependencies](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Dependencies)
+* [Downloads](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Downloads)
+* [Setup](https://github.com/omnisci/omniscidb/wiki/Setup)
+* [Documentation](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Documentation)
+* [Dependencies](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Dependencies)
 * [Known Issues & Limitations](https://www.omnisci.com/docs/latest/7_known_issues.html)
 * [Release Notes](https://www.omnisci.com/docs/latest/7_0_release.html)
-* [Partners](https://github.com/snowcrash007/omniscidb/wiki/OmniSciDB-Partners)
+* [Partners](https://github.com/omnisci/omniscidb/wiki/OmniSciDB-Partners)
 
 ## Community 
-* [Community Resources](https://github.com/snowcrash007/omniscidb/wiki/Community-&-Resources)
+* [Community Resources](https://github.com/omnisci/omniscidb/wiki/Community-&-Resources)
 * [Community Forum](https://community.omnisci.com/home)
-* [Tutorials & Demos](https://github.com/snowcrash007/omniscidb/wiki/Tutorials-&-Demos)
-* [Videos](https://github.com/snowcrash007/omniscidb/wiki/Tutorials-&-Demos#videos)
+* [Tutorials & Demos](https://github.com/omnisci/omniscidb/wiki/Tutorials-&-Demos)
+* [Videos](https://github.com/omnisci/omniscidb/wiki/Tutorials-&-Demos#videos)
 
 ### Contributing
-* [Contributing](https://github.com/snowcrash007/omniscidb/wiki/Contributing)
+* [Contributing](https://github.com/omnisci/omniscidb/wiki/Contributing)
 * [Contribution Wishlist](https://github.com/omnisci/omniscidb/contribute)
-* [Roadmap](https://github.com/snowcrash007/omniscidb/wiki/Roadmap)
+* [Roadmap](https://github.com/omnisci/omniscidb/wiki/Roadmap)
